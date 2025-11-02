@@ -1,0 +1,4 @@
+repository "MAGICWORLD/MAGICWORLD@11270461031744@cloud"
+  path "/"
+    br "/main"
+    co "/main"
