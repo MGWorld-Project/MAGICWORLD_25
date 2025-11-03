@@ -1,0 +1,12 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.2.7f2
+CRC: 2557421443
+HashAppended: 0
+AssetBundleManifest:
+  AssetBundleInfos:
+    Info_0:
+      Name: textures/extra/default-particlealpha
+      Dependencies: {}
+    Info_1:
+      Name: mworlds
+      Dependencies: {}

@@ -1,0 +1,21 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.2.7f2
+CRC: 49095433
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 978645844251776c3c96f0568cded5a4
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 1cfddeea06ce0ec573e0d0ec81ebe20e
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 9a7ed9c43d6ebbc2bbc7e8bba8f02402
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/History World/Anemo - Open World Stylized Island/Effects/Textures/Default-ParticleAlpha.tga
+Dependencies: []
