@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 79d1c78a64303174c96035022216cb7c
+timeCreated: 1662009087
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 40995
+  packageName: Game Kit Controller - Shooter Melee Adventure Creator 3D + 2.5D
+  packageVersion: 3.77c
+  assetPath: Assets/Game Kit Controller/Scriptable Objects/Crafting System/Fire Weapons/P-35.asset
+  uploadId: 710108

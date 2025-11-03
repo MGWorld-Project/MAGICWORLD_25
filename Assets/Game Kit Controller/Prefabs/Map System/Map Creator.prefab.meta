@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 6ab8eb5889b00c342b3db7a2505e9397
+timeCreated: 1561331410
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 40995
+  packageName: Game Kit Controller - Shooter Melee Adventure Creator 3D + 2.5D
+  packageVersion: 3.77c
+  assetPath: Assets/Game Kit Controller/Prefabs/Map System/Map Creator.prefab
+  uploadId: 710108
