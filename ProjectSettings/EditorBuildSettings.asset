@@ -1,0 +1,192 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/SCENES/Home Menu 1.unity
+    guid: 2be654a69e043344491684cb2dff63b5
+  - enabled: 1
+    path: Assets/SCENES/LoginPortal.unity
+    guid: 377d79922cd212c4d9b4b1d0abd867fa
+  - enabled: 1
+    path: Assets/SCENES/log in rewards scene.unity
+    guid: dcfd1ff6093e14c3aafdc91d6113ca38
+  - enabled: 1
+    path: Assets/SCENES/character select.unity
+    guid: 587c464ea21834b479b78c27e541aeb7
+  - enabled: 1
+    path: Assets/SCENES/BackToHub Scroll.unity
+    guid: a99396690e7312c4da1595819f2e7728
+  - enabled: 1
+    path: Assets/SCENES/HUB.unity
+    guid: c98c2e6c6c15dc648987177f255ca510
+  - enabled: 1
+    path: Assets/MISC/BackToHub.unity
+    guid: bb3a7fbe144cf3242ac31b86156ef658
+  - enabled: 1
+    path: Assets/Game Kit Controller/Scenes/Home Menu/Loading Screen Ship.unity
+    guid: 3fb00e202ce010148a4103077b6d0882
+  - enabled: 1
+    path: Assets/Game Kit Controller/Scenes/Home Menu/Loading Screen FarmWorld.unity
+    guid: 1256858de02465a429f977246225a63a
+  - enabled: 0
+    path: Assets/Game Kit Controller/Scenes/Home Menu/Loading Screen CityWorld.unity
+    guid: 660d714f5be11b04c801ec5aae5c35de
+  - enabled: 1
+    path: Assets/Game Kit Controller/Scenes/Home Menu/Loading Screen LearnLand.unity
+    guid: 757a4504d2e48d345b17f9e09265e38d
+  - enabled: 1
+    path: Assets/Game Kit Controller/Scenes/Home Menu/Loading Screen VibeWorld.unity
+    guid: b59cfc636a8e2244780e3e1a67efa4e1
+  - enabled: 0
+    path: Assets/Game Kit Controller/Scenes/Home Menu/Loading Screen SportWorld.unity
+    guid: 52c6c15e1c1661f49a8c81fa44ea3595
+  - enabled: 0
+    path: Assets/Game Kit Controller/Scenes/Home Menu/Loading Screen CarWorld.unity
+    guid: 93cb3f8e67a23d04db339dc8ec3267cb
+  - enabled: 0
+    path: Assets/Game Kit Controller/Scenes/Home Menu/Loading Screen GameWorld.unity
+    guid: f1cad9ed986e057409c6cf569745c436
+  - enabled: 0
+    path: Assets/Game Kit Controller/Scenes/Home Menu/Loading Screen CasinoWorld.unity
+    guid: 649416fb6095f6240be7075c99111939
+  - enabled: 1
+    path: Assets/Game Kit Controller/Scenes/Home Menu/Loading Screen OfficeWorld.unity
+    guid: 0bf69ed5a32a0454db8ab2cd365c98c6
+  - enabled: 0
+    path: Assets/Game Kit Controller/Scenes/Home Menu/Loading Screen CinemaWorld.unity
+    guid: edcc42c2669392f4c8415bcba64f5ec9
+  - enabled: 0
+    path: Assets/Game Kit Controller/Scenes/Home Menu/Loading Screen StudioWorld.unity
+    guid: 6cfe4cf5b11df4144a0ca97674ce1158
+  - enabled: 0
+    path: Assets/Game Kit Controller/Scenes/Home Menu/Loading Screen FashionWorld.unity
+    guid: 5426db704e4bef444ae06db9be53c79d
+  - enabled: 0
+    path: Assets/Game Kit Controller/Scenes/Home Menu/Loading Screen ArtWorld.unity
+    guid: 77de6d9249d7ecb4faa6377a4f3dec8c
+  - enabled: 0
+    path: Assets/Game Kit Controller/Scenes/Home Menu/Loading Screen Ancient world.unity
+    guid: cdc6ff5c7ee804138bdff0b6580a1e0a
+  - enabled: 0
+    path: Assets/Game Kit Controller/Scenes/Home Menu/Loading Screen LoveWorld.unity
+    guid: 4d89787b991344fe19233831b2ceaa96
+  - enabled: 0
+    path: Assets/Game Kit Controller/Scenes/Home Menu/Loading Screen CowboyWorld.unity
+    guid: d68eac6a23fdcf344b0b31524d23cd5a
+  - enabled: 0
+    path: Assets/Game Kit Controller/Scenes/Home Menu/Loading Screen RobotsWorld.unity
+    guid: 4297164fbb40d064bbc121d0ff70f10e
+  - enabled: 0
+    path: Assets/Game Kit Controller/Scenes/Home Menu/Loading Screen ScienceQuantumWorld.unity
+    guid: 0e3571fb6f940f34b86db661d9013950
+  - enabled: 0
+    path: Assets/Game Kit Controller/Scenes/Home Menu/Loading Screen SuperHeroWorld.unity
+    guid: 2c6eeca8d0ddb084eb7168e1ee71904b
+  - enabled: 0
+    path: Assets/Game Kit Controller/Scenes/Home Menu/Loading Screen WorldOfTravel.unity
+    guid: 7f95b4969edf4294a9ffd801d5e1f715
+  - enabled: 0
+    path: Assets/Game Kit Controller/Scenes/Home Menu/Loading Screen HealthWorld.unity
+    guid: f02d385a23030c946ad9eda26fe4f438
+  - enabled: 0
+    path: Assets/Game Kit Controller/Scenes/Home Menu/Loading Screen DataWorld.unity
+    guid: 15d230b07f94cae4d95bec59c41b0800
+  - enabled: 0
+    path: Assets/Game Kit Controller/Scenes/Home Menu/Loading Screen HauntedForest.unity
+    guid: f201964f0a507ec49b6277f6b1de33f9
+  - enabled: 0
+    path: Assets/Game Kit Controller/Scenes/Home Menu/Loading Screen GlobalAid.unity
+    guid: 2ede8b6b7e9a3654490ba116b8e59344
+  - enabled: 1
+    path: Assets/SCENES/Farmworld.unity
+    guid: 431f7011066885b4a90c098aabb065f4
+  - enabled: 0
+    path: Assets/SCENES/Cityworld.unity
+    guid: a5aa46670bd166449a6e6867ddd29700
+  - enabled: 1
+    path: Assets/SCENES/learnland2.unity
+    guid: 19e3c4b42f74dcf47a997985967b93aa
+  - enabled: 0
+    path: Assets/SCENES/LearnLand.unity
+    guid: e95a4445f1fa8ba48b622b44c6793b09
+  - enabled: 1
+    path: Assets/SCENES/Vibeworld.unity
+    guid: 8ac03ebb4b26f394fb1bbed03d26802b
+  - enabled: 0
+    path: Assets/SCENES/sportsworld.unity
+    guid: 7cec0a7eb83053f458aea29bf63ee627
+  - enabled: 0
+    path: Assets/SCENES/CarWorld.unity
+    guid: 5f339e39dae6d2143b318de9b7d77e19
+  - enabled: 0
+    path: Assets/SCENES/GamersWorld.unity
+    guid: 1ef1dfb992bdc2e4eb4db86dfa3517ec
+  - enabled: 0
+    path: Assets/SCENES/CasinoWorld.unity
+    guid: 0bb8a42469086ce47b370d1907998fec
+  - enabled: 1
+    path: Assets/SCENES/officeWorld.unity
+    guid: c038d08b1247e684da0ffad91388bed0
+  - enabled: 0
+    path: Assets/SCENES/cinema.unity
+    guid: a09c6b8d9b41f284aa84067da3605961
+  - enabled: 0
+    path: Assets/SCENES/Hollywood Studio Backlot.unity
+    guid: acecb3dd511f279468ae58b282be8cdf
+  - enabled: 0
+    path: Assets/SCENES/FashionShow.unity
+    guid: d1c3109bdb54ad54c8a2b2838528e640
+  - enabled: 0
+    path: Assets/SCENES/AncientWorld.unity
+    guid: 2e3f4e5b554111147adc08ab46b706ea
+  - enabled: 0
+    path: Assets/SCENES/art world 1.unity
+    guid: 092becf6e291e401483768b1322c4856
+  - enabled: 0
+    path: Assets/SCENES/LoveWorld.unity
+    guid: 313d9acde9555412ead6e8157b8e40fa
+  - enabled: 0
+    path: Assets/SCENES/CowBoyWorld.unity
+    guid: 92a95afb82f527a47ae51c2081167c70
+  - enabled: 0
+    path: Assets/SCENES/RobotsWorld.unity
+    guid: 2e18ac3ddeee9ae4791582cfe6796f5e
+  - enabled: 0
+    path: Assets/SCENES/SciFi Demo.unity
+    guid: 4d37e7834346573428d1f4d93b1b1afd
+  - enabled: 0
+    path: Assets/SCENES/Futuristic Superhero.unity
+    guid: d88ebba7f9d40b740b008f7f993d0252
+  - enabled: 0
+    path: Assets/SCENES/WorldOfTravel.unity
+    guid: 7d926048ae548294e9d8bacb392ee237
+  - enabled: 0
+    path: Assets/SCENES/Hospital Health World.unity
+    guid: 0cac66b14e40c224daeacbc96c905022
+  - enabled: 0
+    path: Assets/SCENES/DataWorld.unity
+    guid: e145516dfc254254bbdd39bcc782be1c
+  - enabled: 0
+    path: Assets/SCENES/Haunted_Scary_Forest.unity
+    guid: c0d944ca9defd20449bc336e50d75a08
+  - enabled: 0
+    path: Assets/SCENES/Global Aid Hub.unity
+    guid: 381786e149b628e46bf1a0c0c28e1d7c
+  m_configObjects:
+    com.unity.adaptiveperformance.google.android.provider_settings: {fileID: 11400000,
+      guid: 07fe93b29f9b78b41babdb52d2a1f3f1, type: 2}
+    com.unity.adaptiveperformance.loader_settings: {fileID: 11400000, guid: 3022f81bff574ec49b5f6ea8bc2662a0,
+      type: 2}
+    com.unity.adaptiveperformance.samsung.android.provider_settings: {fileID: 11400000,
+      guid: b2cb48e94e2efe745a20e7874e3beac9, type: 2}
+    com.unity.adaptiveperformance.simulator.provider_settings: {fileID: 11400000,
+      guid: 39ddfcb3df767cd4cbfc333bf69068f3, type: 2}
+    com.unity.input.settings: {fileID: 11400000, guid: 9e7be553448fa2546aea5752021cbcf7,
+      type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 4419d82f33d36e848b3ed5af4c8da37e,
+      type: 3}
+  m_UseUCBPForAssetBundles: 0
