@@ -1,0 +1,3637 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &440891858292570196
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6669553421641353816}
+  m_Layer: 2
+  m_Name: String Action Position
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6669553421641353816
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 440891858292570196}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0.86, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2897470500483444988}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &965497139602375018
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2217495754770753222}
+  - component: {fileID: 6828066633041648718}
+  - component: {fileID: 4200140401965850344}
+  m_Layer: 2
+  m_Name: Change Player State On Trigger System (On Enter-Exit Prefab)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2217495754770753222
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 965497139602375018}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -1, z: -0, w: 0}
+  m_LocalPosition: {x: 0.009926796, y: -0.15400004, z: 0.6113095}
+  m_LocalScale: {x: 1.5514959, y: 2.941614, z: 1.7527964}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4486615986685552582}
+  - {fileID: 3544672408526284900}
+  m_Father: {fileID: 8274761805016882269}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6828066633041648718
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 965497139602375018}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 45fc770a0dc8169449e7164daf5e37bf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  eventList:
+  - name: 
+    objectToCall: {fileID: 0}
+    functionNameList: []
+    secondsDelay: 0
+    useRandomDelay: 0
+    randomDelayRange: {x: 0, y: 0}
+    sendGameObject: 0
+    objectToSend: {fileID: 0}
+    sendObjectDetected: 1
+    sendObjectDetectedFunction: 
+    sendObjectDetectedByEvent: 1
+    eventToSendObjectDetected:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 541730216150986611}
+          m_TargetAssemblyTypeName: 
+          m_MethodName: setCurrentPlayer
+          m_Mode: 0
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+    useEventFunction: 1
+    eventFunction:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 541730216150986611}
+          m_TargetAssemblyTypeName: 
+          m_MethodName: changePlayerState
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+    useBroadcastMessage: 0
+    broadcastMessageStringList: []
+    useRemoteEvent: 0
+    remoteEventNameList: []
+  enterEventList:
+  - name: 
+    objectToCall: {fileID: 0}
+    functionNameList: []
+    secondsDelay: 0
+    useRandomDelay: 0
+    randomDelayRange: {x: 0, y: 0}
+    sendGameObject: 0
+    objectToSend: {fileID: 0}
+    sendObjectDetected: 1
+    sendObjectDetectedFunction: 
+    sendObjectDetectedByEvent: 1
+    eventToSendObjectDetected:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 541730216150986611}
+          m_TargetAssemblyTypeName: 
+          m_MethodName: setCurrentPlayer
+          m_Mode: 0
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+    useEventFunction: 1
+    eventFunction:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 541730216150986611}
+          m_TargetAssemblyTypeName: 
+          m_MethodName: changePlayerState
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+    useBroadcastMessage: 0
+    broadcastMessageStringList: []
+    useRemoteEvent: 0
+    remoteEventNameList: []
+  exitEventList:
+  - name: 
+    objectToCall: {fileID: 0}
+    functionNameList: []
+    secondsDelay: 0
+    useRandomDelay: 0
+    randomDelayRange: {x: 0, y: 0}
+    sendGameObject: 0
+    objectToSend: {fileID: 0}
+    sendObjectDetected: 1
+    sendObjectDetectedFunction: 
+    sendObjectDetectedByEvent: 1
+    eventToSendObjectDetected:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 5297167297270617753}
+          m_TargetAssemblyTypeName: 
+          m_MethodName: setCurrentPlayer
+          m_Mode: 0
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+    useEventFunction: 1
+    eventFunction:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 5297167297270617753}
+          m_TargetAssemblyTypeName: 
+          m_MethodName: changePlayerState
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+    useBroadcastMessage: 0
+    broadcastMessageStringList: []
+    useRemoteEvent: 0
+    remoteEventNameList: []
+  useSameFunctionInList: 0
+  sameFunctionList: []
+  useSameObjectToCall: 0
+  callThisObject: 0
+  sameObjectToCall: {fileID: 0}
+  triggeredByButton: 0
+  useObjectToTrigger: 0
+  objectNeededToTrigger: {fileID: 0}
+  useTagToTrigger: 1
+  tagNeededToTrigger: Player
+  useTagList: 0
+  tagList: []
+  loopEventAtTheEndEnabled: 0
+  justCallOnTrigger: 0
+  callFunctionEveryTimeTriggered: 1
+  eventTriggered: 0
+  dontUseDelay: 1
+  useSameDelay: 0
+  generalDelay: 0
+  useRandomDelay: 0
+  randomDelayRange: {x: 0, y: 0}
+  triggerEventType: 2
+  useLayerMask: 0
+  layerMask:
+    serializedVersion: 2
+    m_Bits: 0
+  coroutineActive: 0
+  setParentToNull: 0
+  objectDetected: {fileID: 0}
+  triggerEventAtStart: 0
+  isEnter: 0
+  isExit: 0
+--- !u!65 &4200140401965850344
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 965497139602375018}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0.65, z: 0}
+--- !u!1 &2482670314599253424
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2535748035575708686}
+  m_Layer: 2
+  m_Name: Camera Position
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2535748035575708686
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2482670314599253424}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 1, z: 0, w: 0}
+  m_LocalPosition: {x: 0, y: 1.585, z: 1.33}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7768890547047281808}
+  m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
+--- !u!1 &2560587100139013165
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8669976621674253339}
+  m_Layer: 2
+  m_Name: String Action Position
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8669976621674253339
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2560587100139013165}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 1.04, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7768890547047281808}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2599979862360187781
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 9125037317741761310}
+  m_Layer: 2
+  m_Name: Camera Position
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &9125037317741761310
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2599979862360187781}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 1, z: 0, w: 0}
+  m_LocalPosition: {x: 0, y: 1.68, z: 0.898}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 8274761805016882269}
+  m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
+--- !u!1 &3786046452383569457
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 9005697920017018183}
+  m_Layer: 2
+  m_Name: String Action Position
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &9005697920017018183
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3786046452383569457}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0.99, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 8274761805016882269}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &3881384039551995505
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2897470500483444988}
+  - component: {fileID: 5075518816906145347}
+  - component: {fileID: 225779940831337440}
+  - component: {fileID: 5374365391363512766}
+  - component: {fileID: 6907781699842681051}
+  - component: {fileID: 271425426711388115}
+  - component: {fileID: 8879597950024618758}
+  - component: {fileID: 3943782875552246306}
+  - component: {fileID: 8557396205008047743}
+  m_Layer: 2
+  m_Name: Dialog System (With regular answers)
+  m_TagString: device
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!4 &2897470500483444988
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3881384039551995505}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -27.632439, y: 0, z: -3.9570923}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 6669553421641353816}
+  - {fileID: 7047211006281240889}
+  m_Father: {fileID: 8839470613505904580}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &5075518816906145347
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3881384039551995505}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.78, y: 2.06, z: 1.4735863}
+  m_Center: {x: 0, y: 1.02, z: 0.72679317}
+--- !u!114 &225779940831337440
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3881384039551995505}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be8030885d591eb408518d093fad5d5b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  useOnlyForTrigger: 0
+  functionToSetPlayer: 
+  activateDeviceOnTriggerEnter: 0
+  useFreeInteraction: 0
+  useFreeInteractionEvent: 0
+  freeInteractionEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  useMoveCameraToDevice: 1
+  disableDeviceWhenStopUsing: 0
+  stopUsingDeviceWhenUnlock: 1
+  disableAndRemoveDeviceWhenUnlock: 0
+  functionToUseDevice:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 3943782875552246306}
+        m_TargetAssemblyTypeName: 
+        m_MethodName: activateDialog
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  usingDevice: 0
+  unlockFunctionCall:
+    m_PersistentCalls:
+      m_Calls: []
+  lockFunctionCall:
+    m_PersistentCalls:
+      m_Calls: []
+  currentPlayer: {fileID: 0}
+  activateEventOnTriggerStay: 0
+  triggerStayEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  eventOnTriggerStayRate: 0
+  activateEventOnTriggerEnter: 0
+  triggerEnterEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  activateEventOnTriggerExit: 0
+  triggerExitEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  sendPlayerOnTriggerEnter: 0
+  eventToSendPlayerOnTriggerEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  sendPlayerOnTriggerExit: 0
+  eventToSendPlayerOnTriggerExit:
+    m_PersistentCalls:
+      m_Calls: []
+  activateEventIfUnableToUseDevice: 0
+  unableToUseDeviceEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  sendCurrentPlayerOnEvent: 1
+  setCurrentPlayerEvent:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 3943782875552246306}
+        m_TargetAssemblyTypeName: dialogContentSystem, Assembly-CSharp
+        m_MethodName: setCurrentPlayer
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  useEventOnStartUsingDevice: 1
+  useEventOnStopUsingDevice: 1
+  eventOnStartUsingDevice:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: 
+        m_MethodName: setPatrolPauseState
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
+  eventOnStopUsingDevice:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: 
+        m_MethodName: setPatrolPauseState
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  deviceCanBeUsed: 1
+  playerInside: 0
+  cameraMovementManager: {fileID: 0}
+  deviceMovementManager: {fileID: 0}
+  disableDeviceInteractionAfterUsingOnce: 0
+  useConditionSystemToStartDevice: 0
+  mainGKCConditionInfoToStartDevice: {fileID: 0}
+  useConditionSystemToStopDevice: 0
+  mainGKCConditionInfoToStopDevice: {fileID: 0}
+  showDebugPrint: 0
+  creditMan: {fileID: 0}
+--- !u!82 &5374365391363512766
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3881384039551995505}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1.66
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 0
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 0
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 0
+--- !u!114 &6907781699842681051
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3881384039551995505}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f9a8b31f995e2034892d0ff2804df26f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  cameraMovementActive: 1
+  cameraPosition: {fileID: 9178432654888612158}
+  smoothCameraMovement: 1
+  useFixedLerpMovement: 1
+  fixedLerpMovementSpeed: 2
+  cameraMovementSpeedThirdPerson: 1
+  cameraMovementSpeedFirstPerson: 0.2
+  secondMoveCameraToDevice: 0
+  unlockCursor: 1
+  ignoreHideCursorOnClick: 0
+  setNewMouseCursorControllerSpeed: 0
+  newMouseCursroControllerSpeed: 0
+  disablePlayerMeshGameObject: 1
+  enablePlayerMeshGameObjectIfFirstPersonActive: 0
+  ignoreFBAActiveIfDisablePlayerMesh: 0
+  ignoreCameraPositionAdjusmentOnFBA: 0
+  disableWeaponsCamera: 0
+  keepWeaponsIfCarrying: 1
+  drawWeaponsIfPreviouslyCarrying: 1
+  keepOnlyIfPlayerIsOnFirstPerson: 0
+  disableWeaponsDirectlyOnStart: 0
+  ignoreMeleeWeaponCheck: 0
+  carryWeaponOnLowerPositionActive: 0
+  setPlayerCameraRotationOnExit: 0
+  playerPivotTransformThirdPerson: {fileID: 0}
+  playerCameraTransformThirdPerson: {fileID: 0}
+  playerPivotTransformFirstPerson: {fileID: 0}
+  playerCameraTransformFirstPerson: {fileID: 0}
+  alignPlayerWithCameraPositionOnStartUseDevice: 0
+  alignPlayerWithCameraPositionOnStopUseDevice: 0
+  alignPlayerWithCameraRotationOnStartUseDevice: 0
+  alignPlayerWithCameraRotationOnStopUseDevice: 0
+  customAlignPlayerTransform: {fileID: 0}
+  resetPlayerCameraDirection: 0
+  disableSecondaryPlayerHUD: 1
+  disableAllPlayerHUD: 1
+  disableTouchControls: 1
+  disableAllDynamicUIElements: 1
+  disableInteractionTouchButtonOnUsingDevice: 0
+  showGizmo: 0
+  gizmoRadius: 0.1
+  gizmoLabelColor: {r: 0, g: 0, b: 0, a: 1}
+  gizmoArrowLength: 0.3
+  gizmoArrowLineLength: 0.5
+  gizmoArrowAngle: 20
+  gizmoArrowColor: {r: 1, g: 1, b: 1, a: 1}
+  ignoreMoveCameraFunctionEnabled: 0
+--- !u!114 &271425426711388115
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3881384039551995505}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 80fe7bfbecac2ee4895bd133d0b782df, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  deviceName: Friend
+  deviceAction: Talk
+  useMultipleInteraction: 0
+  multipleInteractionNameList: []
+  secondaryDeviceAction: 
+  reloadDeviceActionOnPress: 0
+  hideIconOnPress: 0
+  disableIconOnPress: 0
+  showIcon: 1
+  showTouchIconButton: 1
+  hideIconOnUseDevice: 0
+  showIconOnStopUseDevice: 0
+  useTransformForStringAction: 1
+  transformForStringAction: {fileID: 6669553421641353816}
+  useSeparatedTransformForEveryView: 0
+  transformForThirdPerson: {fileID: 0}
+  transformForFirstPerson: {fileID: 0}
+  useLocalOffset: 1
+  actionOffset: 0
+  setUsingDeviceState: 0
+  setTextFontSizeActive: 0
+  textFontSize: 17
+  iconEnabled: 1
+  useRaycastToDetectDeviceParts: 0
+  usingDevice: 0
+  useCustomMinDistanceToUseDevice: 0
+  customMinDistanceToUseDevice: 0
+  ignoreDistanceToDevice: 0
+  useCustomMinAngleToUse: 0
+  customMinAngleToUseDevice: 0
+  useRelativeDirectionBetweenPlayerAndObject: 0
+  useCustomIconButtonInfo: 0
+  customIconButtonInfoName: 
+  ignoreUseOnlyDeviceIfVisibleOnCamera: 0
+  useCustomDeviceTransformPosition: 0
+  customDeviceTransformPosition: {fileID: 0}
+  useFixedDeviceIconPosition: 0
+  checkIfObstacleBetweenDeviceAndPlayer: 0
+  showIconTexture: 0
+  iconTexture: {fileID: 0}
+  useObjectDescription: 0
+  objectDescription: 
+  descriptionFontSize: 14
+  showObjectAmount: 0
+  objectAmount: 0
+  useHoldInteractionButton: 0
+  holdInteractionButtonDuration: 0
+  showGizmo: 0
+  gizmoLabelColor: {r: 0, g: 1, b: 0, a: 1}
+  gizmoColor: {r: 1, g: 1, b: 1, a: 1}
+  gizmoRadius: 0.3
+--- !u!114 &8879597950024618758
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3881384039551995505}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 17ddab01b84015e4981a3f039ef51d7a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  useOutlineEnabled: 0
+  shaderOutlineWidthName: _Outline
+  shaderOutlineColorName: _OutlineColor
+  useCustomOutlineValues: 0
+  customOutlineWidth: 0.05
+  customOutlineColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  useCustomShader: 0
+  customShader: {fileID: 0}
+  customActiveDuration: 2
+  useTransparencyActive: 1
+  transparencyActive: 0
+  useCustomTransparencyValues: 0
+  customAlphaTransparency: 0
+  meshParent: {fileID: 0}
+  ignoreParticles: 0
+  ignoreLineRenderer: 0
+  useMeshesToIgnore: 0
+  meshesToIgnore: []
+  useCustomMeshList: 0
+  customMeshList: []
+  showDebugPrint: 0
+  renderElementsStored: 0
+  outlineActive: 0
+  outlineTemporaryActive: 0
+  rendererParts: []
+--- !u!114 &3943782875552246306
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3881384039551995505}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9fdf783067d618f479f4353a0453fd4a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  dialogContentID: 1
+  dialogContentScene: 0
+  completeDialogInfoList:
+  - Name: Make Friend AI to follow player
+    ID: 0
+    playDialogWithoutPausingPlayerActions: 0
+    playDialogsAutomatically: 1
+    pausePlayerActionsInput: 0
+    pausePlayerMovementInput: 0
+    canUseInputToSetNextDialog: 1
+    showFullDialogLineOnInputIfTextPartByPart: 1
+    showDialogLineWordByWord: 0
+    dialogLineWordSpeed: 0.5
+    showDialogLineLetterByLetter: 0
+    dialogLineLetterSpeed: 0.03
+    useCustomTextAnchorAndAligment: 0
+    textAnchor: 4
+    stopDialogIfPlayerDistanceTooFar: 0
+    maxDistanceToStopDialog: 0
+    rewindLastDialogIfStopped: 0
+    eventOnDialogStopped:
+      m_PersistentCalls:
+        m_Calls: []
+    playDialogOnTriggerEnter: 0
+    eventToPlayDialogOnTriggerEnter:
+      m_PersistentCalls:
+        m_Calls: []
+    dialogInfoList:
+    - Name: 
+      ID: 0
+      dialogOwnerName: Jay
+      dialogContent: Hi, didn't expet to see you here.
+      showPreviousDialogLineOnOptions: 0
+      dialogLineInfoList: []
+      eventOnDialog:
+        m_PersistentCalls:
+          m_Calls: []
+      useEventToSendPlayer: 0
+      eventToSendPlayer:
+        m_PersistentCalls:
+          m_Calls: []
+      activateWhenDialogClosed: 0
+      activateRemoteTriggerSystem: 0
+      remoteTriggerName: 
+      useNexLineButton: 1
+      isEndOfDialog: 0
+      changeToDialogInfoID: 1
+      dialogInfoIDToActivate: 1
+      useRandomDialogInfoID: 0
+      useRandomDialogRange: 0
+      randomDialogRange: {x: 0, y: 0}
+      randomDialogIDList: 
+      checkConditionForNextLine: 0
+      dialogInfoIDToActivateOnConditionTrue: 0
+      dialogInfoIDToActivateOnConditionFalse: 0
+      eventToCheckConditionForNextLine:
+        m_PersistentCalls:
+          m_Calls: []
+      useEventToSendPlayerToCondition: 0
+      eventToSendPlayerToCondition:
+        m_PersistentCalls:
+          m_Calls: []
+      disableDialogAfterSelect: 0
+      dialogInfoIDToJump: 0
+      dialogInfoDisabled: 0
+      setNextCompleteDialogID: 0
+      setNewCompleteDialogID: 0
+      newCompleteDialogID: 0
+      delayToShowNextDialogLine: 5
+      delayToShowThisDialogLine: 0
+      useDialogLineSound: 0
+      dialogLineSound: {fileID: 0}
+      dialogLineAudioElement:
+        audioPlayMethod: 1
+        audioEventName: 
+        clip: {fileID: 0}
+        audioSourceName: 
+        audioSource: {fileID: 0}
+        audioSourceAssigned: 0
+      useAnimations: 0
+      animationName: 
+      delayToPlayAnimation: 0
+      useDelayToDisableAnimation: 0
+      delayToDisableAnimation: 0
+      animationUsedOnPlayer: 0
+      enableAnimatorLayer: 1
+      animatorLayerToEnableName: Dialogue
+    - Name: 
+      ID: 1
+      dialogOwnerName: Jay
+      dialogContent: Can I join your team?
+      showPreviousDialogLineOnOptions: 0
+      dialogLineInfoList:
+      - Name: 
+        ID: 0
+        dialogLineContent: Yes.
+        dialogInfoIDToActivate: 2
+        useRandomDialogInfoID: 0
+        useRandomDialogRange: 0
+        randomDialogRange: {x: 0, y: 0}
+        randomDialogIDList: 
+        activateRemoteTriggerSystem: 0
+        remoteTriggerName: 
+        dialogLineButton: {fileID: 0}
+        disableLineAfterSelect: 0
+        lineDisabled: 0
+        useStatToShowLine: 0
+        statName: 
+        statIsAmount: 0
+        minStateValue: 0
+        boolStateValue: 0
+        answerNotAvailable: 0
+        extraDialogLineContent: 
+        checkConditionForNextLine: 0
+        dialogInfoIDToActivateOnConditionTrue: 0
+        dialogInfoIDToActivateOnConditionFalse: 0
+        eventToCheckConditionForNextLine:
+          m_PersistentCalls:
+            m_Calls: []
+        useEventToSendPlayerToCondition: 0
+        eventToSendPlayerToCondition:
+          m_PersistentCalls:
+            m_Calls: []
+      - Name: 
+        ID: 0
+        dialogLineContent: No.
+        dialogInfoIDToActivate: 3
+        useRandomDialogInfoID: 0
+        useRandomDialogRange: 0
+        randomDialogRange: {x: 0, y: 0}
+        randomDialogIDList: 
+        activateRemoteTriggerSystem: 0
+        remoteTriggerName: 
+        dialogLineButton: {fileID: 0}
+        disableLineAfterSelect: 0
+        lineDisabled: 0
+        useStatToShowLine: 0
+        statName: 
+        statIsAmount: 0
+        minStateValue: 0
+        boolStateValue: 0
+        answerNotAvailable: 0
+        extraDialogLineContent: 
+        checkConditionForNextLine: 0
+        dialogInfoIDToActivateOnConditionTrue: 0
+        dialogInfoIDToActivateOnConditionFalse: 0
+        eventToCheckConditionForNextLine:
+          m_PersistentCalls:
+            m_Calls: []
+        useEventToSendPlayerToCondition: 0
+        eventToSendPlayerToCondition:
+          m_PersistentCalls:
+            m_Calls: []
+      - Name: 
+        ID: 0
+        dialogLineContent: More people in my team?
+        dialogInfoIDToActivate: 4
+        useRandomDialogInfoID: 0
+        useRandomDialogRange: 0
+        randomDialogRange: {x: 0, y: 0}
+        randomDialogIDList: 
+        activateRemoteTriggerSystem: 0
+        remoteTriggerName: 
+        dialogLineButton: {fileID: 0}
+        disableLineAfterSelect: 0
+        lineDisabled: 0
+        useStatToShowLine: 0
+        statName: 
+        statIsAmount: 0
+        minStateValue: 0
+        boolStateValue: 0
+        answerNotAvailable: 0
+        extraDialogLineContent: 
+        checkConditionForNextLine: 0
+        dialogInfoIDToActivateOnConditionTrue: 0
+        dialogInfoIDToActivateOnConditionFalse: 0
+        eventToCheckConditionForNextLine:
+          m_PersistentCalls:
+            m_Calls: []
+        useEventToSendPlayerToCondition: 0
+        eventToSendPlayerToCondition:
+          m_PersistentCalls:
+            m_Calls: []
+      eventOnDialog:
+        m_PersistentCalls:
+          m_Calls: []
+      useEventToSendPlayer: 0
+      eventToSendPlayer:
+        m_PersistentCalls:
+          m_Calls: []
+      activateWhenDialogClosed: 0
+      activateRemoteTriggerSystem: 0
+      remoteTriggerName: 
+      useNexLineButton: 0
+      isEndOfDialog: 0
+      changeToDialogInfoID: 0
+      dialogInfoIDToActivate: 0
+      useRandomDialogInfoID: 0
+      useRandomDialogRange: 0
+      randomDialogRange: {x: 0, y: 0}
+      randomDialogIDList: 
+      checkConditionForNextLine: 0
+      dialogInfoIDToActivateOnConditionTrue: 0
+      dialogInfoIDToActivateOnConditionFalse: 0
+      eventToCheckConditionForNextLine:
+        m_PersistentCalls:
+          m_Calls: []
+      useEventToSendPlayerToCondition: 0
+      eventToSendPlayerToCondition:
+        m_PersistentCalls:
+          m_Calls: []
+      disableDialogAfterSelect: 0
+      dialogInfoIDToJump: 0
+      dialogInfoDisabled: 0
+      setNextCompleteDialogID: 0
+      setNewCompleteDialogID: 0
+      newCompleteDialogID: 0
+      delayToShowNextDialogLine: 5
+      delayToShowThisDialogLine: 0
+      useDialogLineSound: 0
+      dialogLineSound: {fileID: 0}
+      dialogLineAudioElement:
+        audioPlayMethod: 1
+        audioEventName: 
+        clip: {fileID: 0}
+        audioSourceName: 
+        audioSource: {fileID: 0}
+        audioSourceAssigned: 0
+      useAnimations: 0
+      animationName: 
+      delayToPlayAnimation: 0
+      useDelayToDisableAnimation: 0
+      delayToDisableAnimation: 0
+      animationUsedOnPlayer: 0
+      enableAnimatorLayer: 1
+      animatorLayerToEnableName: Dialogue
+    - Name: 
+      ID: 2
+      dialogOwnerName: Jay
+      dialogContent: Nice, let me open that door.
+      showPreviousDialogLineOnOptions: 0
+      dialogLineInfoList: []
+      eventOnDialog:
+        m_PersistentCalls:
+          m_Calls:
+          - m_Target: {fileID: 225779940831337440}
+            m_TargetAssemblyTypeName: 
+            m_MethodName: removeDeviceFromListExternalCall
+            m_Mode: 1
+            m_Arguments:
+              m_ObjectArgument: {fileID: 0}
+              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+              m_IntArgument: 0
+              m_FloatArgument: 0
+              m_StringArgument: 
+              m_BoolArgument: 0
+            m_CallState: 2
+          - m_Target: {fileID: 5075518816906145347}
+            m_TargetAssemblyTypeName: 
+            m_MethodName: set_enabled
+            m_Mode: 6
+            m_Arguments:
+              m_ObjectArgument: {fileID: 0}
+              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+              m_IntArgument: 0
+              m_FloatArgument: 0
+              m_StringArgument: 
+              m_BoolArgument: 0
+            m_CallState: 2
+          - m_Target: {fileID: 0}
+            m_TargetAssemblyTypeName: 
+            m_MethodName: unlockDoor
+            m_Mode: 1
+            m_Arguments:
+              m_ObjectArgument: {fileID: 0}
+              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+              m_IntArgument: 0
+              m_FloatArgument: 0
+              m_StringArgument: 
+              m_BoolArgument: 0
+            m_CallState: 2
+      useEventToSendPlayer: 0
+      eventToSendPlayer:
+        m_PersistentCalls:
+          m_Calls: []
+      activateWhenDialogClosed: 1
+      activateRemoteTriggerSystem: 1
+      remoteTriggerName: Add AI as friend in the friend list manager
+      useNexLineButton: 0
+      isEndOfDialog: 1
+      changeToDialogInfoID: 0
+      dialogInfoIDToActivate: 0
+      useRandomDialogInfoID: 0
+      useRandomDialogRange: 0
+      randomDialogRange: {x: 0, y: 0}
+      randomDialogIDList: 
+      checkConditionForNextLine: 0
+      dialogInfoIDToActivateOnConditionTrue: 0
+      dialogInfoIDToActivateOnConditionFalse: 0
+      eventToCheckConditionForNextLine:
+        m_PersistentCalls:
+          m_Calls: []
+      useEventToSendPlayerToCondition: 0
+      eventToSendPlayerToCondition:
+        m_PersistentCalls:
+          m_Calls: []
+      disableDialogAfterSelect: 0
+      dialogInfoIDToJump: 0
+      dialogInfoDisabled: 0
+      setNextCompleteDialogID: 0
+      setNewCompleteDialogID: 0
+      newCompleteDialogID: 0
+      delayToShowNextDialogLine: 5
+      delayToShowThisDialogLine: 0
+      useDialogLineSound: 0
+      dialogLineSound: {fileID: 0}
+      dialogLineAudioElement:
+        audioPlayMethod: 1
+        audioEventName: 
+        clip: {fileID: 0}
+        audioSourceName: 
+        audioSource: {fileID: 0}
+        audioSourceAssigned: 0
+      useAnimations: 0
+      animationName: 
+      delayToPlayAnimation: 0
+      useDelayToDisableAnimation: 0
+      delayToDisableAnimation: 0
+      animationUsedOnPlayer: 0
+      enableAnimatorLayer: 1
+      animatorLayerToEnableName: Dialogue
+    - Name: 
+      ID: 3
+      dialogOwnerName: Jay
+      dialogContent: Oh men, why everyone always tell me the same?
+      showPreviousDialogLineOnOptions: 0
+      dialogLineInfoList: []
+      eventOnDialog:
+        m_PersistentCalls:
+          m_Calls: []
+      useEventToSendPlayer: 0
+      eventToSendPlayer:
+        m_PersistentCalls:
+          m_Calls: []
+      activateWhenDialogClosed: 0
+      activateRemoteTriggerSystem: 0
+      remoteTriggerName: 
+      useNexLineButton: 0
+      isEndOfDialog: 1
+      changeToDialogInfoID: 0
+      dialogInfoIDToActivate: 0
+      useRandomDialogInfoID: 0
+      useRandomDialogRange: 0
+      randomDialogRange: {x: 0, y: 0}
+      randomDialogIDList: 
+      checkConditionForNextLine: 0
+      dialogInfoIDToActivateOnConditionTrue: 0
+      dialogInfoIDToActivateOnConditionFalse: 0
+      eventToCheckConditionForNextLine:
+        m_PersistentCalls:
+          m_Calls: []
+      useEventToSendPlayerToCondition: 0
+      eventToSendPlayerToCondition:
+        m_PersistentCalls:
+          m_Calls: []
+      disableDialogAfterSelect: 0
+      dialogInfoIDToJump: 0
+      dialogInfoDisabled: 0
+      setNextCompleteDialogID: 0
+      setNewCompleteDialogID: 0
+      newCompleteDialogID: 0
+      delayToShowNextDialogLine: 5
+      delayToShowThisDialogLine: 0
+      useDialogLineSound: 0
+      dialogLineSound: {fileID: 0}
+      dialogLineAudioElement:
+        audioPlayMethod: 1
+        audioEventName: 
+        clip: {fileID: 0}
+        audioSourceName: 
+        audioSource: {fileID: 0}
+        audioSourceAssigned: 0
+      useAnimations: 0
+      animationName: 
+      delayToPlayAnimation: 0
+      useDelayToDisableAnimation: 0
+      delayToDisableAnimation: 0
+      animationUsedOnPlayer: 0
+      enableAnimatorLayer: 1
+      animatorLayerToEnableName: Dialogue
+    - Name: 
+      ID: 4
+      dialogOwnerName: Jay
+      dialogContent: Without me, that door don't wont open. What do you say then?
+      showPreviousDialogLineOnOptions: 0
+      dialogLineInfoList: []
+      eventOnDialog:
+        m_PersistentCalls:
+          m_Calls: []
+      useEventToSendPlayer: 0
+      eventToSendPlayer:
+        m_PersistentCalls:
+          m_Calls: []
+      activateWhenDialogClosed: 0
+      activateRemoteTriggerSystem: 0
+      remoteTriggerName: 
+      useNexLineButton: 1
+      isEndOfDialog: 0
+      changeToDialogInfoID: 1
+      dialogInfoIDToActivate: 1
+      useRandomDialogInfoID: 0
+      useRandomDialogRange: 0
+      randomDialogRange: {x: 0, y: 0}
+      randomDialogIDList: 
+      checkConditionForNextLine: 0
+      dialogInfoIDToActivateOnConditionTrue: 0
+      dialogInfoIDToActivateOnConditionFalse: 0
+      eventToCheckConditionForNextLine:
+        m_PersistentCalls:
+          m_Calls: []
+      useEventToSendPlayerToCondition: 0
+      eventToSendPlayerToCondition:
+        m_PersistentCalls:
+          m_Calls: []
+      disableDialogAfterSelect: 0
+      dialogInfoIDToJump: 0
+      dialogInfoDisabled: 0
+      setNextCompleteDialogID: 0
+      setNewCompleteDialogID: 0
+      newCompleteDialogID: 0
+      delayToShowNextDialogLine: 5
+      delayToShowThisDialogLine: 0
+      useDialogLineSound: 0
+      dialogLineSound: {fileID: 0}
+      dialogLineAudioElement:
+        audioPlayMethod: 1
+        audioEventName: 
+        clip: {fileID: 0}
+        audioSourceName: 
+        audioSource: {fileID: 0}
+        audioSourceAssigned: 0
+      useAnimations: 0
+      animationName: 
+      delayToPlayAnimation: 0
+      useDelayToDisableAnimation: 0
+      delayToDisableAnimation: 0
+      animationUsedOnPlayer: 0
+      enableAnimatorLayer: 1
+      animatorLayerToEnableName: Dialogue
+  currentDialogIndex: 0
+  dialogOwner: {fileID: 0}
+  showDialogOnwerName: 1
+  dialogActive: 0
+  dialogInProcess: 0
+  playingExternalDialog: 0
+  useEventsOnStartEndDialog: 0
+  eventOnStartDialog:
+    m_PersistentCalls:
+      m_Calls: []
+  eventOnEndDialog:
+    m_PersistentCalls:
+      m_Calls: []
+  pauseAIOnDialogStart: 0
+  resumeAIOnDialogEnd: 0
+  interruptWanderAroundStateIfActiveOnDialogStart: 0
+  disableWanderAroundStateOnDialogEnd: 0
+  useAnimations: 0
+  mainAnimator: {fileID: 0}
+  mainPlayerController: {fileID: 0}
+  playerAnimationsOnDialogEnabled: 1
+  dialogueActiveAnimatorName: Dialogue Active
+  newCharacterToAddDialog: {fileID: 0}
+  useDialogContentTemplate: 0
+  mainDialogContentTemplate: {fileID: 0}
+--- !u!114 &8557396205008047743
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3881384039551995505}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ceb6c90a67d825418766c477c318629, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  followObjectActive: 1
+  objectToFollow: {fileID: 0}
+  followPosition: 1
+  followRotation: 1
+  mainTransform: {fileID: 2897470500483444988}
+  checkIfObjectToFollowNull: 0
+  objectToFollowLocated: 0
+  showDebugPrint: 0
+--- !u!1 &4517528167714426524
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8839470613505904580}
+  m_Layer: 0
+  m_Name: Dialog Elements
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8839470613505904580
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4517528167714426524}
+  serializedVersion: 2
+  m_LocalRotation: {x: -1.0804513e-10, y: 1.1368684e-13, z: 4.2462964e-14, w: 1}
+  m_LocalPosition: {x: -7.494386, y: -3.2724385, z: -35.44026}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2897470500483444988}
+  - {fileID: 7768890547047281808}
+  - {fileID: 8274761805016882269}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &5129164785187511394
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8274761805016882269}
+  - component: {fileID: 1241642384670721314}
+  - component: {fileID: 4663432713858091431}
+  - component: {fileID: 3429574718913719245}
+  - component: {fileID: 4427102146571051082}
+  - component: {fileID: 2569679143535828843}
+  - component: {fileID: 5020904547128213530}
+  - component: {fileID: 528149895141269390}
+  - component: {fileID: 2573945605410423257}
+  - component: {fileID: 3186056464430906654}
+  m_Layer: 2
+  m_Name: Dialog System (Free Dialog Without Pause)
+  m_TagString: device
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!4 &8274761805016882269
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5129164785187511394}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
+  m_LocalPosition: {x: -12.78, y: 0, z: 22.06}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 9005697920017018183}
+  - {fileID: 9125037317741761310}
+  - {fileID: 2217495754770753222}
+  m_Father: {fileID: 8839470613505904580}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &1241642384670721314
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5129164785187511394}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.2225952, y: 2.06, z: 1.2998216}
+  m_Center: {x: -0.028022766, y: 1.12, z: 0.6399108}
+--- !u!114 &4663432713858091431
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5129164785187511394}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be8030885d591eb408518d093fad5d5b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  useOnlyForTrigger: 1
+  functionToSetPlayer: setCurrentPlayer
+  activateDeviceOnTriggerEnter: 0
+  useFreeInteraction: 0
+  useFreeInteractionEvent: 0
+  freeInteractionEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  useMoveCameraToDevice: 0
+  disableDeviceWhenStopUsing: 0
+  stopUsingDeviceWhenUnlock: 0
+  disableAndRemoveDeviceWhenUnlock: 0
+  functionToUseDevice:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 528149895141269390}
+        m_TargetAssemblyTypeName: 
+        m_MethodName: activateDialog
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1241642384670721314}
+        m_TargetAssemblyTypeName: 
+        m_MethodName: set_enabled
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 4663432713858091431}
+        m_TargetAssemblyTypeName: 
+        m_MethodName: removeDeviceFromListWithoutDisablingDevice
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 4663432713858091431}
+        m_TargetAssemblyTypeName: 
+        m_MethodName: setUsingDeviceState
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  usingDevice: 0
+  unlockFunctionCall:
+    m_PersistentCalls:
+      m_Calls: []
+  lockFunctionCall:
+    m_PersistentCalls:
+      m_Calls: []
+  currentPlayer: {fileID: 0}
+  activateEventOnTriggerStay: 0
+  triggerStayEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  eventOnTriggerStayRate: 0
+  activateEventOnTriggerEnter: 0
+  triggerEnterEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  activateEventOnTriggerExit: 0
+  triggerExitEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  sendPlayerOnTriggerEnter: 0
+  eventToSendPlayerOnTriggerEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  sendPlayerOnTriggerExit: 0
+  eventToSendPlayerOnTriggerExit:
+    m_PersistentCalls:
+      m_Calls: []
+  activateEventIfUnableToUseDevice: 0
+  unableToUseDeviceEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  sendCurrentPlayerOnEvent: 1
+  setCurrentPlayerEvent:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 528149895141269390}
+        m_TargetAssemblyTypeName: 
+        m_MethodName: setCurrentPlayer
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  useEventOnStartUsingDevice: 0
+  useEventOnStopUsingDevice: 0
+  eventOnStartUsingDevice:
+    m_PersistentCalls:
+      m_Calls: []
+  eventOnStopUsingDevice:
+    m_PersistentCalls:
+      m_Calls: []
+  deviceCanBeUsed: 1
+  playerInside: 0
+  cameraMovementManager: {fileID: 0}
+  deviceMovementManager: {fileID: 0}
+  disableDeviceInteractionAfterUsingOnce: 0
+  useConditionSystemToStartDevice: 0
+  mainGKCConditionInfoToStartDevice: {fileID: 0}
+  useConditionSystemToStopDevice: 0
+  mainGKCConditionInfoToStopDevice: {fileID: 0}
+  showDebugPrint: 0
+  creditMan: {fileID: 0}
+--- !u!82 &3429574718913719245
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5129164785187511394}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1.66
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 0
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 0
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 0
+--- !u!114 &4427102146571051082
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5129164785187511394}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f9a8b31f995e2034892d0ff2804df26f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  cameraMovementActive: 1
+  cameraPosition: {fileID: 2599979862360187781}
+  smoothCameraMovement: 1
+  useFixedLerpMovement: 1
+  fixedLerpMovementSpeed: 2
+  cameraMovementSpeedThirdPerson: 1
+  cameraMovementSpeedFirstPerson: 0.2
+  secondMoveCameraToDevice: 0
+  unlockCursor: 1
+  ignoreHideCursorOnClick: 0
+  setNewMouseCursorControllerSpeed: 0
+  newMouseCursroControllerSpeed: 0
+  disablePlayerMeshGameObject: 1
+  enablePlayerMeshGameObjectIfFirstPersonActive: 0
+  ignoreFBAActiveIfDisablePlayerMesh: 0
+  ignoreCameraPositionAdjusmentOnFBA: 0
+  disableWeaponsCamera: 0
+  keepWeaponsIfCarrying: 1
+  drawWeaponsIfPreviouslyCarrying: 1
+  keepOnlyIfPlayerIsOnFirstPerson: 0
+  disableWeaponsDirectlyOnStart: 0
+  ignoreMeleeWeaponCheck: 0
+  carryWeaponOnLowerPositionActive: 0
+  setPlayerCameraRotationOnExit: 0
+  playerPivotTransformThirdPerson: {fileID: 0}
+  playerCameraTransformThirdPerson: {fileID: 0}
+  playerPivotTransformFirstPerson: {fileID: 0}
+  playerCameraTransformFirstPerson: {fileID: 0}
+  alignPlayerWithCameraPositionOnStartUseDevice: 0
+  alignPlayerWithCameraPositionOnStopUseDevice: 0
+  alignPlayerWithCameraRotationOnStartUseDevice: 0
+  alignPlayerWithCameraRotationOnStopUseDevice: 0
+  customAlignPlayerTransform: {fileID: 0}
+  resetPlayerCameraDirection: 0
+  disableSecondaryPlayerHUD: 0
+  disableAllPlayerHUD: 1
+  disableTouchControls: 1
+  disableAllDynamicUIElements: 1
+  disableInteractionTouchButtonOnUsingDevice: 0
+  showGizmo: 0
+  gizmoRadius: 0.1
+  gizmoLabelColor: {r: 0, g: 0, b: 0, a: 1}
+  gizmoArrowLength: 0.3
+  gizmoArrowLineLength: 0.5
+  gizmoArrowAngle: 20
+  gizmoArrowColor: {r: 1, g: 1, b: 1, a: 1}
+  ignoreMoveCameraFunctionEnabled: 0
+--- !u!114 &2569679143535828843
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5129164785187511394}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 80fe7bfbecac2ee4895bd133d0b782df, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  deviceName: Friend
+  deviceAction: Talk
+  useMultipleInteraction: 0
+  multipleInteractionNameList: []
+  secondaryDeviceAction: 
+  reloadDeviceActionOnPress: 0
+  hideIconOnPress: 0
+  disableIconOnPress: 0
+  showIcon: 1
+  showTouchIconButton: 1
+  hideIconOnUseDevice: 0
+  showIconOnStopUseDevice: 0
+  useTransformForStringAction: 1
+  transformForStringAction: {fileID: 9005697920017018183}
+  useSeparatedTransformForEveryView: 0
+  transformForThirdPerson: {fileID: 0}
+  transformForFirstPerson: {fileID: 0}
+  useLocalOffset: 1
+  actionOffset: 0
+  setUsingDeviceState: 0
+  setTextFontSizeActive: 0
+  textFontSize: 17
+  iconEnabled: 1
+  useRaycastToDetectDeviceParts: 0
+  usingDevice: 0
+  useCustomMinDistanceToUseDevice: 0
+  customMinDistanceToUseDevice: 0
+  ignoreDistanceToDevice: 0
+  useCustomMinAngleToUse: 0
+  customMinAngleToUseDevice: 0
+  useRelativeDirectionBetweenPlayerAndObject: 0
+  useCustomIconButtonInfo: 0
+  customIconButtonInfoName: 
+  ignoreUseOnlyDeviceIfVisibleOnCamera: 0
+  useCustomDeviceTransformPosition: 0
+  customDeviceTransformPosition: {fileID: 0}
+  useFixedDeviceIconPosition: 0
+  checkIfObstacleBetweenDeviceAndPlayer: 0
+  showIconTexture: 0
+  iconTexture: {fileID: 0}
+  useObjectDescription: 0
+  objectDescription: 
+  descriptionFontSize: 14
+  showObjectAmount: 0
+  objectAmount: 0
+  useHoldInteractionButton: 0
+  holdInteractionButtonDuration: 0
+  showGizmo: 0
+  gizmoLabelColor: {r: 0, g: 1, b: 0, a: 1}
+  gizmoColor: {r: 1, g: 1, b: 1, a: 1}
+  gizmoRadius: 0.3
+--- !u!114 &5020904547128213530
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5129164785187511394}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 17ddab01b84015e4981a3f039ef51d7a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  useOutlineEnabled: 0
+  shaderOutlineWidthName: _Outline
+  shaderOutlineColorName: _OutlineColor
+  useCustomOutlineValues: 0
+  customOutlineWidth: 0.05
+  customOutlineColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  useCustomShader: 0
+  customShader: {fileID: 0}
+  customActiveDuration: 2
+  useTransparencyActive: 1
+  transparencyActive: 0
+  useCustomTransparencyValues: 0
+  customAlphaTransparency: 0
+  meshParent: {fileID: 0}
+  ignoreParticles: 0
+  ignoreLineRenderer: 0
+  useMeshesToIgnore: 0
+  meshesToIgnore: []
+  useCustomMeshList: 0
+  customMeshList: []
+  showDebugPrint: 0
+  renderElementsStored: 0
+  outlineActive: 0
+  outlineTemporaryActive: 0
+  rendererParts: []
+--- !u!114 &528149895141269390
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5129164785187511394}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9fdf783067d618f479f4353a0453fd4a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  dialogContentID: 2
+  dialogContentScene: 0
+  completeDialogInfoList:
+  - Name: 
+    ID: 0
+    playDialogWithoutPausingPlayerActions: 1
+    playDialogsAutomatically: 1
+    pausePlayerActionsInput: 0
+    pausePlayerMovementInput: 0
+    canUseInputToSetNextDialog: 1
+    showFullDialogLineOnInputIfTextPartByPart: 1
+    showDialogLineWordByWord: 0
+    dialogLineWordSpeed: 0.5
+    showDialogLineLetterByLetter: 0
+    dialogLineLetterSpeed: 0.03
+    useCustomTextAnchorAndAligment: 0
+    textAnchor: 3
+    stopDialogIfPlayerDistanceTooFar: 0
+    maxDistanceToStopDialog: 0
+    rewindLastDialogIfStopped: 0
+    eventOnDialogStopped:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 1241642384670721314}
+          m_TargetAssemblyTypeName: 
+          m_MethodName: set_enabled
+          m_Mode: 6
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 1
+          m_CallState: 2
+    playDialogOnTriggerEnter: 0
+    eventToPlayDialogOnTriggerEnter:
+      m_PersistentCalls:
+        m_Calls: []
+    dialogInfoList:
+    - Name: 
+      ID: 0
+      dialogOwnerName: "Random Citizen N\xBA2"
+      dialogContent: Hi there. If you pay attention, I am talking to you directly
+        without pausing your actions, like many games do. Pretty cool, huh?
+      showPreviousDialogLineOnOptions: 0
+      dialogLineInfoList: []
+      eventOnDialog:
+        m_PersistentCalls:
+          m_Calls: []
+      useEventToSendPlayer: 0
+      eventToSendPlayer:
+        m_PersistentCalls:
+          m_Calls: []
+      activateWhenDialogClosed: 0
+      activateRemoteTriggerSystem: 0
+      remoteTriggerName: 
+      useNexLineButton: 1
+      isEndOfDialog: 0
+      changeToDialogInfoID: 0
+      dialogInfoIDToActivate: 0
+      useRandomDialogInfoID: 0
+      useRandomDialogRange: 0
+      randomDialogRange: {x: 0, y: 0}
+      randomDialogIDList: 
+      checkConditionForNextLine: 0
+      dialogInfoIDToActivateOnConditionTrue: 0
+      dialogInfoIDToActivateOnConditionFalse: 0
+      eventToCheckConditionForNextLine:
+        m_PersistentCalls:
+          m_Calls: []
+      useEventToSendPlayerToCondition: 0
+      eventToSendPlayerToCondition:
+        m_PersistentCalls:
+          m_Calls: []
+      disableDialogAfterSelect: 0
+      dialogInfoIDToJump: 0
+      dialogInfoDisabled: 0
+      setNextCompleteDialogID: 0
+      setNewCompleteDialogID: 0
+      newCompleteDialogID: 0
+      delayToShowNextDialogLine: 7.5
+      delayToShowThisDialogLine: 0.1
+      useDialogLineSound: 1
+      dialogLineSound: {fileID: 8300000, guid: 1fdceaba5d413934d89a6cf503796adc, type: 3}
+      dialogLineAudioElement:
+        audioPlayMethod: 1
+        audioEventName: 
+        clip: {fileID: 0}
+        audioSourceName: 
+        audioSource: {fileID: 0}
+        audioSourceAssigned: 0
+      useAnimations: 0
+      animationName: 
+      delayToPlayAnimation: 0
+      useDelayToDisableAnimation: 0
+      delayToDisableAnimation: 0
+      animationUsedOnPlayer: 0
+      enableAnimatorLayer: 1
+      animatorLayerToEnableName: Dialogue
+    - Name: 
+      ID: 1
+      dialogOwnerName: "Random Citizen N\xBA2"
+      dialogContent: Well, it is a very common thing, I mean, there are situations
+        where you need that some NPC or character tells something to you while you
+        keep playing.
+      showPreviousDialogLineOnOptions: 0
+      dialogLineInfoList: []
+      eventOnDialog:
+        m_PersistentCalls:
+          m_Calls: []
+      useEventToSendPlayer: 0
+      eventToSendPlayer:
+        m_PersistentCalls:
+          m_Calls: []
+      activateWhenDialogClosed: 0
+      activateRemoteTriggerSystem: 0
+      remoteTriggerName: 
+      useNexLineButton: 1
+      isEndOfDialog: 0
+      changeToDialogInfoID: 0
+      dialogInfoIDToActivate: 0
+      useRandomDialogInfoID: 0
+      useRandomDialogRange: 0
+      randomDialogRange: {x: 0, y: 0}
+      randomDialogIDList: 
+      checkConditionForNextLine: 0
+      dialogInfoIDToActivateOnConditionTrue: 0
+      dialogInfoIDToActivateOnConditionFalse: 0
+      eventToCheckConditionForNextLine:
+        m_PersistentCalls:
+          m_Calls: []
+      useEventToSendPlayerToCondition: 0
+      eventToSendPlayerToCondition:
+        m_PersistentCalls:
+          m_Calls: []
+      disableDialogAfterSelect: 0
+      dialogInfoIDToJump: 0
+      dialogInfoDisabled: 0
+      setNextCompleteDialogID: 0
+      setNewCompleteDialogID: 0
+      newCompleteDialogID: 0
+      delayToShowNextDialogLine: 8
+      delayToShowThisDialogLine: 0
+      useDialogLineSound: 1
+      dialogLineSound: {fileID: 8300000, guid: 64b8e206053fced489d9a71d46f143ff, type: 3}
+      dialogLineAudioElement:
+        audioPlayMethod: 1
+        audioEventName: 
+        clip: {fileID: 0}
+        audioSourceName: 
+        audioSource: {fileID: 0}
+        audioSourceAssigned: 0
+      useAnimations: 0
+      animationName: 
+      delayToPlayAnimation: 0
+      useDelayToDisableAnimation: 0
+      delayToDisableAnimation: 0
+      animationUsedOnPlayer: 0
+      enableAnimatorLayer: 1
+      animatorLayerToEnableName: Dialogue
+    - Name: 
+      ID: 2
+      dialogOwnerName: "Random Citizen N\xBA2"
+      dialogContent: It is a way to not break the action and make things more dynamic
+        and natural.
+      showPreviousDialogLineOnOptions: 0
+      dialogLineInfoList: []
+      eventOnDialog:
+        m_PersistentCalls:
+          m_Calls: []
+      useEventToSendPlayer: 0
+      eventToSendPlayer:
+        m_PersistentCalls:
+          m_Calls: []
+      activateWhenDialogClosed: 0
+      activateRemoteTriggerSystem: 0
+      remoteTriggerName: 
+      useNexLineButton: 1
+      isEndOfDialog: 0
+      changeToDialogInfoID: 0
+      dialogInfoIDToActivate: 0
+      useRandomDialogInfoID: 0
+      useRandomDialogRange: 0
+      randomDialogRange: {x: 0, y: 0}
+      randomDialogIDList: 
+      checkConditionForNextLine: 0
+      dialogInfoIDToActivateOnConditionTrue: 0
+      dialogInfoIDToActivateOnConditionFalse: 0
+      eventToCheckConditionForNextLine:
+        m_PersistentCalls:
+          m_Calls: []
+      useEventToSendPlayerToCondition: 0
+      eventToSendPlayerToCondition:
+        m_PersistentCalls:
+          m_Calls: []
+      disableDialogAfterSelect: 0
+      dialogInfoIDToJump: 0
+      dialogInfoDisabled: 0
+      setNextCompleteDialogID: 0
+      setNewCompleteDialogID: 0
+      newCompleteDialogID: 0
+      delayToShowNextDialogLine: 4
+      delayToShowThisDialogLine: 0
+      useDialogLineSound: 1
+      dialogLineSound: {fileID: 8300000, guid: da5e0013f02b63740baf9ec21a37e04a, type: 3}
+      dialogLineAudioElement:
+        audioPlayMethod: 1
+        audioEventName: 
+        clip: {fileID: 0}
+        audioSourceName: 
+        audioSource: {fileID: 0}
+        audioSourceAssigned: 0
+      useAnimations: 0
+      animationName: 
+      delayToPlayAnimation: 0
+      useDelayToDisableAnimation: 0
+      delayToDisableAnimation: 0
+      animationUsedOnPlayer: 0
+      enableAnimatorLayer: 1
+      animatorLayerToEnableName: Dialogue
+    - Name: 
+      ID: 3
+      dialogOwnerName: "Random Citizen N\xBA2"
+      dialogContent: And this is embarassing, but I haven't nothing more to tell
+        you yet.
+      showPreviousDialogLineOnOptions: 0
+      dialogLineInfoList: []
+      eventOnDialog:
+        m_PersistentCalls:
+          m_Calls:
+          - m_Target: {fileID: 1241642384670721314}
+            m_TargetAssemblyTypeName: 
+            m_MethodName: set_enabled
+            m_Mode: 6
+            m_Arguments:
+              m_ObjectArgument: {fileID: 0}
+              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+              m_IntArgument: 0
+              m_FloatArgument: 0
+              m_StringArgument: 
+              m_BoolArgument: 1
+            m_CallState: 2
+      useEventToSendPlayer: 0
+      eventToSendPlayer:
+        m_PersistentCalls:
+          m_Calls: []
+      activateWhenDialogClosed: 1
+      activateRemoteTriggerSystem: 0
+      remoteTriggerName: 
+      useNexLineButton: 1
+      isEndOfDialog: 0
+      changeToDialogInfoID: 0
+      dialogInfoIDToActivate: 0
+      useRandomDialogInfoID: 0
+      useRandomDialogRange: 0
+      randomDialogRange: {x: 0, y: 0}
+      randomDialogIDList: 
+      checkConditionForNextLine: 0
+      dialogInfoIDToActivateOnConditionTrue: 0
+      dialogInfoIDToActivateOnConditionFalse: 0
+      eventToCheckConditionForNextLine:
+        m_PersistentCalls:
+          m_Calls: []
+      useEventToSendPlayerToCondition: 0
+      eventToSendPlayerToCondition:
+        m_PersistentCalls:
+          m_Calls: []
+      disableDialogAfterSelect: 0
+      dialogInfoIDToJump: 0
+      dialogInfoDisabled: 0
+      setNextCompleteDialogID: 1
+      setNewCompleteDialogID: 0
+      newCompleteDialogID: 0
+      delayToShowNextDialogLine: 3.5
+      delayToShowThisDialogLine: 0
+      useDialogLineSound: 1
+      dialogLineSound: {fileID: 8300000, guid: ecd134a0e3e26674fb8edd6bb5874913, type: 3}
+      dialogLineAudioElement:
+        audioPlayMethod: 1
+        audioEventName: 
+        clip: {fileID: 0}
+        audioSourceName: 
+        audioSource: {fileID: 0}
+        audioSourceAssigned: 0
+      useAnimations: 0
+      animationName: 
+      delayToPlayAnimation: 0
+      useDelayToDisableAnimation: 0
+      delayToDisableAnimation: 0
+      animationUsedOnPlayer: 0
+      enableAnimatorLayer: 1
+      animatorLayerToEnableName: Dialogue
+  - Name: 
+    ID: 1
+    playDialogWithoutPausingPlayerActions: 1
+    playDialogsAutomatically: 1
+    pausePlayerActionsInput: 0
+    pausePlayerMovementInput: 0
+    canUseInputToSetNextDialog: 1
+    showFullDialogLineOnInputIfTextPartByPart: 1
+    showDialogLineWordByWord: 0
+    dialogLineWordSpeed: 0.5
+    showDialogLineLetterByLetter: 0
+    dialogLineLetterSpeed: 0.03
+    useCustomTextAnchorAndAligment: 0
+    textAnchor: 3
+    stopDialogIfPlayerDistanceTooFar: 0
+    maxDistanceToStopDialog: 0
+    rewindLastDialogIfStopped: 0
+    eventOnDialogStopped:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 1241642384670721314}
+          m_TargetAssemblyTypeName: 
+          m_MethodName: set_enabled
+          m_Mode: 6
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 1
+          m_CallState: 2
+    playDialogOnTriggerEnter: 0
+    eventToPlayDialogOnTriggerEnter:
+      m_PersistentCalls:
+        m_Calls: []
+    dialogInfoList:
+    - Name: 
+      ID: 0
+      dialogOwnerName: "Random Citizen N\xBA2"
+      dialogContent: I have nothing much to tell to you for now. Maybe later.
+      showPreviousDialogLineOnOptions: 0
+      dialogLineInfoList: []
+      eventOnDialog:
+        m_PersistentCalls:
+          m_Calls:
+          - m_Target: {fileID: 1241642384670721314}
+            m_TargetAssemblyTypeName: 
+            m_MethodName: set_enabled
+            m_Mode: 6
+            m_Arguments:
+              m_ObjectArgument: {fileID: 0}
+              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+              m_IntArgument: 0
+              m_FloatArgument: 0
+              m_StringArgument: 
+              m_BoolArgument: 1
+            m_CallState: 2
+      useEventToSendPlayer: 0
+      eventToSendPlayer:
+        m_PersistentCalls:
+          m_Calls: []
+      activateWhenDialogClosed: 1
+      activateRemoteTriggerSystem: 0
+      remoteTriggerName: 
+      useNexLineButton: 1
+      isEndOfDialog: 0
+      changeToDialogInfoID: 0
+      dialogInfoIDToActivate: 0
+      useRandomDialogInfoID: 0
+      useRandomDialogRange: 0
+      randomDialogRange: {x: 0, y: 0}
+      randomDialogIDList: 
+      checkConditionForNextLine: 0
+      dialogInfoIDToActivateOnConditionTrue: 0
+      dialogInfoIDToActivateOnConditionFalse: 0
+      eventToCheckConditionForNextLine:
+        m_PersistentCalls:
+          m_Calls: []
+      useEventToSendPlayerToCondition: 0
+      eventToSendPlayerToCondition:
+        m_PersistentCalls:
+          m_Calls: []
+      disableDialogAfterSelect: 0
+      dialogInfoIDToJump: 0
+      dialogInfoDisabled: 0
+      setNextCompleteDialogID: 1
+      setNewCompleteDialogID: 0
+      newCompleteDialogID: 0
+      delayToShowNextDialogLine: 3.5
+      delayToShowThisDialogLine: 0.2
+      useDialogLineSound: 1
+      dialogLineSound: {fileID: 8300000, guid: 2cf42823b10111947a322051832955b2, type: 3}
+      dialogLineAudioElement:
+        audioPlayMethod: 1
+        audioEventName: 
+        clip: {fileID: 0}
+        audioSourceName: 
+        audioSource: {fileID: 0}
+        audioSourceAssigned: 0
+      useAnimations: 0
+      animationName: 
+      delayToPlayAnimation: 0
+      useDelayToDisableAnimation: 0
+      delayToDisableAnimation: 0
+      animationUsedOnPlayer: 0
+      enableAnimatorLayer: 1
+      animatorLayerToEnableName: Dialogue
+  - Name: 
+    ID: 2
+    playDialogWithoutPausingPlayerActions: 1
+    playDialogsAutomatically: 1
+    pausePlayerActionsInput: 0
+    pausePlayerMovementInput: 0
+    canUseInputToSetNextDialog: 1
+    showFullDialogLineOnInputIfTextPartByPart: 1
+    showDialogLineWordByWord: 0
+    dialogLineWordSpeed: 0.5
+    showDialogLineLetterByLetter: 0
+    dialogLineLetterSpeed: 0.03
+    useCustomTextAnchorAndAligment: 0
+    textAnchor: 3
+    stopDialogIfPlayerDistanceTooFar: 0
+    maxDistanceToStopDialog: 0
+    rewindLastDialogIfStopped: 0
+    eventOnDialogStopped:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 1241642384670721314}
+          m_TargetAssemblyTypeName: 
+          m_MethodName: set_enabled
+          m_Mode: 6
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 1
+          m_CallState: 2
+    playDialogOnTriggerEnter: 0
+    eventToPlayDialogOnTriggerEnter:
+      m_PersistentCalls:
+        m_Calls: []
+    dialogInfoList:
+    - Name: 
+      ID: 0
+      dialogOwnerName: "Random Citizen N\xBA2"
+      dialogContent: Nope. Still nothing to tell you about.
+      showPreviousDialogLineOnOptions: 0
+      dialogLineInfoList: []
+      eventOnDialog:
+        m_PersistentCalls:
+          m_Calls:
+          - m_Target: {fileID: 1241642384670721314}
+            m_TargetAssemblyTypeName: 
+            m_MethodName: set_enabled
+            m_Mode: 6
+            m_Arguments:
+              m_ObjectArgument: {fileID: 0}
+              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+              m_IntArgument: 0
+              m_FloatArgument: 0
+              m_StringArgument: 
+              m_BoolArgument: 1
+            m_CallState: 2
+      useEventToSendPlayer: 0
+      eventToSendPlayer:
+        m_PersistentCalls:
+          m_Calls: []
+      activateWhenDialogClosed: 1
+      activateRemoteTriggerSystem: 0
+      remoteTriggerName: 
+      useNexLineButton: 1
+      isEndOfDialog: 0
+      changeToDialogInfoID: 0
+      dialogInfoIDToActivate: 0
+      useRandomDialogInfoID: 0
+      useRandomDialogRange: 0
+      randomDialogRange: {x: 0, y: 0}
+      randomDialogIDList: 
+      checkConditionForNextLine: 0
+      dialogInfoIDToActivateOnConditionTrue: 0
+      dialogInfoIDToActivateOnConditionFalse: 0
+      eventToCheckConditionForNextLine:
+        m_PersistentCalls:
+          m_Calls: []
+      useEventToSendPlayerToCondition: 0
+      eventToSendPlayerToCondition:
+        m_PersistentCalls:
+          m_Calls: []
+      disableDialogAfterSelect: 0
+      dialogInfoIDToJump: 0
+      dialogInfoDisabled: 0
+      setNextCompleteDialogID: 1
+      setNewCompleteDialogID: 0
+      newCompleteDialogID: 0
+      delayToShowNextDialogLine: 3
+      delayToShowThisDialogLine: 0.2
+      useDialogLineSound: 1
+      dialogLineSound: {fileID: 8300000, guid: 2467256c66258d548a1b3ea273fd4608, type: 3}
+      dialogLineAudioElement:
+        audioPlayMethod: 1
+        audioEventName: 
+        clip: {fileID: 0}
+        audioSourceName: 
+        audioSource: {fileID: 0}
+        audioSourceAssigned: 0
+      useAnimations: 0
+      animationName: 
+      delayToPlayAnimation: 0
+      useDelayToDisableAnimation: 0
+      delayToDisableAnimation: 0
+      animationUsedOnPlayer: 0
+      enableAnimatorLayer: 1
+      animatorLayerToEnableName: Dialogue
+  - Name: 
+    ID: 3
+    playDialogWithoutPausingPlayerActions: 1
+    playDialogsAutomatically: 1
+    pausePlayerActionsInput: 0
+    pausePlayerMovementInput: 0
+    canUseInputToSetNextDialog: 1
+    showFullDialogLineOnInputIfTextPartByPart: 1
+    showDialogLineWordByWord: 0
+    dialogLineWordSpeed: 0.5
+    showDialogLineLetterByLetter: 0
+    dialogLineLetterSpeed: 0.03
+    useCustomTextAnchorAndAligment: 0
+    textAnchor: 3
+    stopDialogIfPlayerDistanceTooFar: 0
+    maxDistanceToStopDialog: 0
+    rewindLastDialogIfStopped: 0
+    eventOnDialogStopped:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 1241642384670721314}
+          m_TargetAssemblyTypeName: 
+          m_MethodName: set_enabled
+          m_Mode: 6
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 1
+          m_CallState: 2
+    playDialogOnTriggerEnter: 0
+    eventToPlayDialogOnTriggerEnter:
+      m_PersistentCalls:
+        m_Calls: []
+    dialogInfoList:
+    - Name: 
+      ID: 0
+      dialogOwnerName: "Random Citizen N\xBA2"
+      dialogContent: (Gasp...) How many times are you going to insist? I have nothing
+        to say.
+      showPreviousDialogLineOnOptions: 0
+      dialogLineInfoList: []
+      eventOnDialog:
+        m_PersistentCalls:
+          m_Calls:
+          - m_Target: {fileID: 1241642384670721314}
+            m_TargetAssemblyTypeName: 
+            m_MethodName: set_enabled
+            m_Mode: 6
+            m_Arguments:
+              m_ObjectArgument: {fileID: 0}
+              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+              m_IntArgument: 0
+              m_FloatArgument: 0
+              m_StringArgument: 
+              m_BoolArgument: 1
+            m_CallState: 2
+      useEventToSendPlayer: 0
+      eventToSendPlayer:
+        m_PersistentCalls:
+          m_Calls: []
+      activateWhenDialogClosed: 1
+      activateRemoteTriggerSystem: 0
+      remoteTriggerName: 
+      useNexLineButton: 1
+      isEndOfDialog: 0
+      changeToDialogInfoID: 0
+      dialogInfoIDToActivate: 0
+      useRandomDialogInfoID: 0
+      useRandomDialogRange: 0
+      randomDialogRange: {x: 0, y: 0}
+      randomDialogIDList: 
+      checkConditionForNextLine: 0
+      dialogInfoIDToActivateOnConditionTrue: 0
+      dialogInfoIDToActivateOnConditionFalse: 0
+      eventToCheckConditionForNextLine:
+        m_PersistentCalls:
+          m_Calls: []
+      useEventToSendPlayerToCondition: 0
+      eventToSendPlayerToCondition:
+        m_PersistentCalls:
+          m_Calls: []
+      disableDialogAfterSelect: 0
+      dialogInfoIDToJump: 0
+      dialogInfoDisabled: 0
+      setNextCompleteDialogID: 0
+      setNewCompleteDialogID: 1
+      newCompleteDialogID: 1
+      delayToShowNextDialogLine: 4
+      delayToShowThisDialogLine: 0.2
+      useDialogLineSound: 1
+      dialogLineSound: {fileID: 8300000, guid: d7435df7091c40f47990fb07cf04004e, type: 3}
+      dialogLineAudioElement:
+        audioPlayMethod: 1
+        audioEventName: 
+        clip: {fileID: 0}
+        audioSourceName: 
+        audioSource: {fileID: 0}
+        audioSourceAssigned: 0
+      useAnimations: 0
+      animationName: 
+      delayToPlayAnimation: 0
+      useDelayToDisableAnimation: 0
+      delayToDisableAnimation: 0
+      animationUsedOnPlayer: 0
+      enableAnimatorLayer: 1
+      animatorLayerToEnableName: Dialogue
+  currentDialogIndex: 0
+  dialogOwner: {fileID: 0}
+  showDialogOnwerName: 1
+  dialogActive: 0
+  dialogInProcess: 0
+  playingExternalDialog: 0
+  useEventsOnStartEndDialog: 0
+  eventOnStartDialog:
+    m_PersistentCalls:
+      m_Calls: []
+  eventOnEndDialog:
+    m_PersistentCalls:
+      m_Calls: []
+  pauseAIOnDialogStart: 0
+  resumeAIOnDialogEnd: 0
+  interruptWanderAroundStateIfActiveOnDialogStart: 0
+  disableWanderAroundStateOnDialogEnd: 0
+  useAnimations: 0
+  mainAnimator: {fileID: 0}
+  mainPlayerController: {fileID: 0}
+  playerAnimationsOnDialogEnabled: 1
+  dialogueActiveAnimatorName: Dialogue Active
+  newCharacterToAddDialog: {fileID: 0}
+  useDialogContentTemplate: 0
+  mainDialogContentTemplate: {fileID: 0}
+--- !u!114 &2573945605410423257
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5129164785187511394}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ceb6c90a67d825418766c477c318629, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  followObjectActive: 1
+  objectToFollow: {fileID: 0}
+  followPosition: 1
+  followRotation: 1
+  mainTransform: {fileID: 8274761805016882269}
+  checkIfObjectToFollowNull: 1
+  objectToFollowLocated: 0
+  showDebugPrint: 0
+--- !u!114 &3186056464430906654
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5129164785187511394}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f24ec67cdbece344ba0a0c3f888975a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  setNewDialogIndex: 0
+  newDialogIndex: 0
+  checkDialogContentSystemID: 0
+  IDToCheck: 0
+  mainDialogContentSystem: {fileID: 528149895141269390}
+  mainElectronicDevice: {fileID: 4663432713858091431}
+  assignObjectManually: 1
+  playerToConfigure: {fileID: 0}
+  searchPlayerOnSceneIfNotAssigned: 1
+--- !u!1 &5362964010992978118
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3544672408526284900}
+  - component: {fileID: 5297167297270617753}
+  m_Layer: 2
+  m_Name: Change Player State System (Regular Walk Speed Example)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3544672408526284900
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5362964010992978118}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1.0000013, y: 0.9999988, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2217495754770753222}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5297167297270617753
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5362964010992978118}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 415646ac301bfa544b2959ae07c4bef4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  changePlayerStatesEnabled: 1
+  disableTriggerAfterEnter: 0
+  changePlayerMode: 0
+  playerModeName: 
+  setJumpEnabledState: 0
+  jumpEnabledState: 0
+  setDoubleJumpState: 0
+  doubleJumpState: 0
+  setCameraViewState: 0
+  setCameraToFirstPerson: 0
+  setNewDefaultThirdPersonCameraState: 0
+  newDefaultThirdPersonCameraStateName: 
+  setActionToChangeBetweenViewsState: 0
+  actionToChangeBetweenViewsState: 0
+  setCameraStateName: 0
+  cameraStateName: 
+  resetCameraRotationState: 0
+  setPlayerInputActionState: 0
+  playerInputActionState: 0
+  multiAxesInputName: 
+  axesInputName: 
+  setIgnoreCheckInputActiveState: 0
+  ignoreCheckInputActiveState: 0
+  multiAxesInputNameList: []
+  drawWeapon: 0
+  drawCurrentWeapon: 0
+  drawCertainWeapon: 0
+  weaponNameToDraw: 
+  isFireWeapon: 0
+  keepWeapon: 0
+  setCarryWeaponOnLowerPositionState: 1
+  carryWeaponOnLowerPositionState: 0
+  setCanFireWeaponsState: 1
+  canFireWeaponsState: 1
+  setGravityPowerState: 0
+  gravityPowerState: 0
+  setZeroGravityModeState: 0
+  zeroGravityModeState: 0
+  setGravityDirection: 0
+  setGravityManager: {fileID: 0}
+  setFreeFloatingModeState: 0
+  freeFloatingModeState: 0
+  setLookAtPointState: 0
+  lookAtPointState: 0
+  pointToLook: {fileID: 0}
+  useDurationToLookAtPoint: 0
+  durationToLookAtPoint: 0
+  enableLookAtPointStateAfterDuration: 0
+  setLookAtPointSpeed: 0
+  lookAtPointSpeed: 0
+  setMaxDistanceToFindTarget: 0
+  maxDistanceToFindTarget: 0
+  setUseLookTargetIconState: 0
+  useLookTargetIconState: 0
+  setOriginalUseLookTargetIconState: 0
+  setCameraZoomState: 0
+  cameraZoomState: 0
+  useCameraZoomDuration: 0
+  cameraZoomDuration: 0
+  enableCameraZoonInputAfterDuration: 0
+  setTransparentSurfaceDetectionState: 0
+  transparentSurfaceDetectionState: 0
+  setWalkSpeedValue: 0
+  walkSpeedValue: 1
+  setOriginalWalkSpeedValue: 0
+  setIncreaseWalkSpeedValue: 0
+  increaseWalkSpeedValue: 1
+  setIncreaseWalkSpeedEnabled: 0
+  increaseWalkSpeedEnabled: 0
+  setOriginalIncreaseWalkSpeedEnabledValue: 0
+  setPlayerStatusID: 0
+  playerStatusID: 0
+  setOriginalPlayerStatusID: 0
+  setCrouchState: 0
+  crouchStateToActivate: 0
+  setSprintEnabledState: 0
+  sprintEnabledState: 0
+  setOriginalSprintEnabledState: 0
+  setStairsAdherenceValue: 0
+  stairsMaxValue: 0.25
+  stairsMinValue: 0.2
+  stairsGroundAdherence: 8
+  changeRootMotionActive: 0
+  useRootMotionActive: 1
+  activateRagdollState: 0
+  ragdollPushDirection: {fileID: 0}
+  ragdollPushForceAmount: 0
+  setAbility: 0
+  abilityNameToSet: 
+  useAbilitiesListToEnable: 0
+  abilitiesListToEnable: []
+  useAbilitiesListToDisable: 0
+  abilitiesListToDisable: []
+  setCurrentPower: 0
+  currentPowerName: 
+  setCompassEnableValue: 0
+  compassEnabledValue: 0
+  showDebugPrint: 0
+  useRemoteEventOnObjectsFound: 0
+  removeEventNameList: []
+  useEventOnTrigger: 0
+  eventOnTrigger:
+    m_PersistentCalls:
+      m_Calls: []
+  sendPlayerOnEvent: 0
+  playerSendEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  setPlayerManually: 0
+  playerToConfigure: {fileID: 0}
+  currentPlayer: {fileID: 0}
+  searchPlayerOnSceneIfNotAssigned: 1
+--- !u!1 &8340307602815616027
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7768890547047281808}
+  - component: {fileID: 959537573729655739}
+  - component: {fileID: 600040174952243442}
+  - component: {fileID: 3212544540275326999}
+  - component: {fileID: 167793075608327201}
+  - component: {fileID: 5617591651535973257}
+  - component: {fileID: 2378356171878748363}
+  - component: {fileID: 3903442905753692619}
+  - component: {fileID: 1957221395529162587}
+  m_Layer: 2
+  m_Name: Dialog System (To Follow Player)
+  m_TagString: device
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7768890547047281808
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8340307602815616027}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.07655569, y: -0.9956972, z: -0.013041459, w: 0.05055933}
+  m_LocalPosition: {x: 8.958014, y: 0.025290722, z: 25.244411}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 8669976621674253339}
+  - {fileID: 2535748035575708686}
+  m_Father: {fileID: 8839470613505904580}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &959537573729655739
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8340307602815616027}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.2225952, y: 2.06, z: 1.2998216}
+  m_Center: {x: -0.028022766, y: 1.05, z: 0.6399108}
+--- !u!114 &600040174952243442
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8340307602815616027}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be8030885d591eb408518d093fad5d5b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  useOnlyForTrigger: 0
+  functionToSetPlayer: 
+  activateDeviceOnTriggerEnter: 0
+  useFreeInteraction: 0
+  useFreeInteractionEvent: 0
+  freeInteractionEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  useMoveCameraToDevice: 1
+  disableDeviceWhenStopUsing: 0
+  stopUsingDeviceWhenUnlock: 1
+  disableAndRemoveDeviceWhenUnlock: 0
+  functionToUseDevice:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 3903442905753692619}
+        m_TargetAssemblyTypeName: dialogContentSystem, Assembly-CSharp
+        m_MethodName: activateDialog
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  usingDevice: 0
+  unlockFunctionCall:
+    m_PersistentCalls:
+      m_Calls: []
+  lockFunctionCall:
+    m_PersistentCalls:
+      m_Calls: []
+  currentPlayer: {fileID: 0}
+  activateEventOnTriggerStay: 0
+  triggerStayEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  eventOnTriggerStayRate: 0
+  activateEventOnTriggerEnter: 0
+  triggerEnterEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  activateEventOnTriggerExit: 0
+  triggerExitEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  sendPlayerOnTriggerEnter: 0
+  eventToSendPlayerOnTriggerEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  sendPlayerOnTriggerExit: 0
+  eventToSendPlayerOnTriggerExit:
+    m_PersistentCalls:
+      m_Calls: []
+  activateEventIfUnableToUseDevice: 0
+  unableToUseDeviceEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  sendCurrentPlayerOnEvent: 1
+  setCurrentPlayerEvent:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 3903442905753692619}
+        m_TargetAssemblyTypeName: dialogContentSystem, Assembly-CSharp
+        m_MethodName: setCurrentPlayer
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  useEventOnStartUsingDevice: 0
+  useEventOnStopUsingDevice: 0
+  eventOnStartUsingDevice:
+    m_PersistentCalls:
+      m_Calls: []
+  eventOnStopUsingDevice:
+    m_PersistentCalls:
+      m_Calls: []
+  deviceCanBeUsed: 1
+  playerInside: 1
+  cameraMovementManager: {fileID: 167793075608327201}
+  deviceMovementManager: {fileID: 0}
+  disableDeviceInteractionAfterUsingOnce: 0
+  useConditionSystemToStartDevice: 0
+  mainGKCConditionInfoToStartDevice: {fileID: 0}
+  useConditionSystemToStopDevice: 0
+  mainGKCConditionInfoToStopDevice: {fileID: 0}
+  showDebugPrint: 0
+  creditMan: {fileID: 0}
+--- !u!82 &3212544540275326999
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8340307602815616027}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1.66
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 0
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 0
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 0
+--- !u!114 &167793075608327201
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8340307602815616027}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f9a8b31f995e2034892d0ff2804df26f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  cameraMovementActive: 1
+  cameraPosition: {fileID: 2482670314599253424}
+  smoothCameraMovement: 1
+  useFixedLerpMovement: 1
+  fixedLerpMovementSpeed: 2
+  cameraMovementSpeedThirdPerson: 1
+  cameraMovementSpeedFirstPerson: 0.2
+  secondMoveCameraToDevice: 0
+  unlockCursor: 1
+  ignoreHideCursorOnClick: 0
+  setNewMouseCursorControllerSpeed: 0
+  newMouseCursroControllerSpeed: 0
+  disablePlayerMeshGameObject: 1
+  enablePlayerMeshGameObjectIfFirstPersonActive: 0
+  ignoreFBAActiveIfDisablePlayerMesh: 0
+  ignoreCameraPositionAdjusmentOnFBA: 0
+  disableWeaponsCamera: 0
+  keepWeaponsIfCarrying: 1
+  drawWeaponsIfPreviouslyCarrying: 1
+  keepOnlyIfPlayerIsOnFirstPerson: 0
+  disableWeaponsDirectlyOnStart: 0
+  ignoreMeleeWeaponCheck: 0
+  carryWeaponOnLowerPositionActive: 0
+  setPlayerCameraRotationOnExit: 0
+  playerPivotTransformThirdPerson: {fileID: 0}
+  playerCameraTransformThirdPerson: {fileID: 0}
+  playerPivotTransformFirstPerson: {fileID: 0}
+  playerCameraTransformFirstPerson: {fileID: 0}
+  alignPlayerWithCameraPositionOnStartUseDevice: 0
+  alignPlayerWithCameraPositionOnStopUseDevice: 0
+  alignPlayerWithCameraRotationOnStartUseDevice: 0
+  alignPlayerWithCameraRotationOnStopUseDevice: 0
+  customAlignPlayerTransform: {fileID: 0}
+  resetPlayerCameraDirection: 0
+  disableSecondaryPlayerHUD: 0
+  disableAllPlayerHUD: 1
+  disableTouchControls: 1
+  disableAllDynamicUIElements: 1
+  disableInteractionTouchButtonOnUsingDevice: 0
+  showGizmo: 0
+  gizmoRadius: 0.1
+  gizmoLabelColor: {r: 0, g: 0, b: 0, a: 1}
+  gizmoArrowLength: 0.3
+  gizmoArrowLineLength: 0.5
+  gizmoArrowAngle: 20
+  gizmoArrowColor: {r: 1, g: 1, b: 1, a: 1}
+  ignoreMoveCameraFunctionEnabled: 0
+--- !u!114 &5617591651535973257
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8340307602815616027}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 80fe7bfbecac2ee4895bd133d0b782df, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  deviceName: Vice Captain
+  deviceAction: Talk
+  useMultipleInteraction: 0
+  multipleInteractionNameList: []
+  secondaryDeviceAction: 
+  reloadDeviceActionOnPress: 0
+  hideIconOnPress: 0
+  disableIconOnPress: 0
+  showIcon: 1
+  showTouchIconButton: 1
+  hideIconOnUseDevice: 0
+  showIconOnStopUseDevice: 0
+  useTransformForStringAction: 1
+  transformForStringAction: {fileID: 8669976621674253339}
+  useSeparatedTransformForEveryView: 0
+  transformForThirdPerson: {fileID: 0}
+  transformForFirstPerson: {fileID: 0}
+  useLocalOffset: 1
+  actionOffset: 0
+  setUsingDeviceState: 0
+  setTextFontSizeActive: 0
+  textFontSize: 17
+  iconEnabled: 1
+  useRaycastToDetectDeviceParts: 0
+  usingDevice: 0
+  useCustomMinDistanceToUseDevice: 0
+  customMinDistanceToUseDevice: 0
+  ignoreDistanceToDevice: 0
+  useCustomMinAngleToUse: 0
+  customMinAngleToUseDevice: 0
+  useRelativeDirectionBetweenPlayerAndObject: 0
+  useCustomIconButtonInfo: 0
+  customIconButtonInfoName: 
+  ignoreUseOnlyDeviceIfVisibleOnCamera: 0
+  useCustomDeviceTransformPosition: 0
+  customDeviceTransformPosition: {fileID: 0}
+  useFixedDeviceIconPosition: 0
+  checkIfObstacleBetweenDeviceAndPlayer: 0
+  showIconTexture: 0
+  iconTexture: {fileID: 0}
+  useObjectDescription: 0
+  objectDescription: 
+  descriptionFontSize: 14
+  showObjectAmount: 0
+  objectAmount: 0
+  useHoldInteractionButton: 0
+  holdInteractionButtonDuration: 0
+  showGizmo: 0
+  gizmoLabelColor: {r: 0, g: 1, b: 0, a: 1}
+  gizmoColor: {r: 1, g: 1, b: 1, a: 1}
+  gizmoRadius: 0.3
+--- !u!114 &2378356171878748363
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8340307602815616027}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 17ddab01b84015e4981a3f039ef51d7a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  useOutlineEnabled: 0
+  shaderOutlineWidthName: _Outline
+  shaderOutlineColorName: _OutlineColor
+  useCustomOutlineValues: 0
+  customOutlineWidth: 0.05
+  customOutlineColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  useCustomShader: 0
+  customShader: {fileID: 0}
+  customActiveDuration: 2
+  useTransparencyActive: 1
+  transparencyActive: 0
+  useCustomTransparencyValues: 0
+  customAlphaTransparency: 0
+  meshParent: {fileID: 8340307602815616027}
+  ignoreParticles: 0
+  ignoreLineRenderer: 0
+  useMeshesToIgnore: 0
+  meshesToIgnore: []
+  useCustomMeshList: 0
+  customMeshList: []
+  showDebugPrint: 0
+  renderElementsStored: 0
+  outlineActive: 1
+  outlineTemporaryActive: 0
+  rendererParts: []
+--- !u!114 &3903442905753692619
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8340307602815616027}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9fdf783067d618f479f4353a0453fd4a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  dialogContentID: 0
+  dialogContentScene: 0
+  completeDialogInfoList:
+  - Name: Make Friend AI to follow player
+    ID: 0
+    playDialogWithoutPausingPlayerActions: 0
+    playDialogsAutomatically: 1
+    pausePlayerActionsInput: 0
+    pausePlayerMovementInput: 0
+    canUseInputToSetNextDialog: 1
+    showFullDialogLineOnInputIfTextPartByPart: 1
+    showDialogLineWordByWord: 0
+    dialogLineWordSpeed: 0.5
+    showDialogLineLetterByLetter: 0
+    dialogLineLetterSpeed: 0.03
+    useCustomTextAnchorAndAligment: 0
+    textAnchor: 4
+    stopDialogIfPlayerDistanceTooFar: 0
+    maxDistanceToStopDialog: 0
+    rewindLastDialogIfStopped: 0
+    eventOnDialogStopped:
+      m_PersistentCalls:
+        m_Calls: []
+    playDialogOnTriggerEnter: 0
+    eventToPlayDialogOnTriggerEnter:
+      m_PersistentCalls:
+        m_Calls: []
+    dialogInfoList:
+    - Name: 
+      ID: 1
+      dialogOwnerName: Vice Captain
+      dialogContent: "Welcome Captain, \nI am currently on Ship Inspection.\n\nHead
+        straight Up to the bridge."
+      showPreviousDialogLineOnOptions: 0
+      dialogLineInfoList: []
+      eventOnDialog:
+        m_PersistentCalls:
+          m_Calls: []
+      useEventToSendPlayer: 0
+      eventToSendPlayer:
+        m_PersistentCalls:
+          m_Calls: []
+      activateWhenDialogClosed: 0
+      activateRemoteTriggerSystem: 0
+      remoteTriggerName: 
+      useNexLineButton: 1
+      isEndOfDialog: 0
+      changeToDialogInfoID: 0
+      dialogInfoIDToActivate: 0
+      useRandomDialogInfoID: 0
+      useRandomDialogRange: 0
+      randomDialogRange: {x: 0, y: 0}
+      randomDialogIDList: 
+      checkConditionForNextLine: 0
+      dialogInfoIDToActivateOnConditionTrue: 0
+      dialogInfoIDToActivateOnConditionFalse: 0
+      eventToCheckConditionForNextLine:
+        m_PersistentCalls:
+          m_Calls: []
+      useEventToSendPlayerToCondition: 0
+      eventToSendPlayerToCondition:
+        m_PersistentCalls:
+          m_Calls: []
+      disableDialogAfterSelect: 0
+      dialogInfoIDToJump: 0
+      dialogInfoDisabled: 0
+      setNextCompleteDialogID: 0
+      setNewCompleteDialogID: 0
+      newCompleteDialogID: 0
+      delayToShowNextDialogLine: 5
+      delayToShowThisDialogLine: 0
+      useDialogLineSound: 0
+      dialogLineSound: {fileID: 0}
+      dialogLineAudioElement:
+        audioPlayMethod: 1
+        audioEventName: 
+        clip: {fileID: 0}
+        audioSourceName: 
+        audioSource: {fileID: 0}
+        audioSourceAssigned: 0
+      useAnimations: 0
+      animationName: 
+      delayToPlayAnimation: 0
+      useDelayToDisableAnimation: 0
+      delayToDisableAnimation: 0
+      animationUsedOnPlayer: 0
+      enableAnimatorLayer: 1
+      animatorLayerToEnableName: Dialogue
+    - Name: 
+      ID: 1
+      dialogOwnerName: Vice Captain
+      dialogContent: Press "Enter" to open the Bridge Door
+      showPreviousDialogLineOnOptions: 0
+      dialogLineInfoList: []
+      eventOnDialog:
+        m_PersistentCalls:
+          m_Calls: []
+      useEventToSendPlayer: 0
+      eventToSendPlayer:
+        m_PersistentCalls:
+          m_Calls: []
+      activateWhenDialogClosed: 0
+      activateRemoteTriggerSystem: 0
+      remoteTriggerName: 
+      useNexLineButton: 1
+      isEndOfDialog: 0
+      changeToDialogInfoID: 0
+      dialogInfoIDToActivate: 0
+      useRandomDialogInfoID: 0
+      useRandomDialogRange: 0
+      randomDialogRange: {x: 0, y: 0}
+      randomDialogIDList: 
+      checkConditionForNextLine: 0
+      dialogInfoIDToActivateOnConditionTrue: 0
+      dialogInfoIDToActivateOnConditionFalse: 0
+      eventToCheckConditionForNextLine:
+        m_PersistentCalls:
+          m_Calls: []
+      useEventToSendPlayerToCondition: 0
+      eventToSendPlayerToCondition:
+        m_PersistentCalls:
+          m_Calls: []
+      disableDialogAfterSelect: 0
+      dialogInfoIDToJump: 0
+      dialogInfoDisabled: 0
+      setNextCompleteDialogID: 0
+      setNewCompleteDialogID: 0
+      newCompleteDialogID: 0
+      delayToShowNextDialogLine: 5
+      delayToShowThisDialogLine: 0
+      useDialogLineSound: 0
+      dialogLineSound: {fileID: 0}
+      dialogLineAudioElement:
+        audioPlayMethod: 1
+        audioEventName: 
+        clip: {fileID: 0}
+        audioSourceName: 
+        audioSource: {fileID: 0}
+        audioSourceAssigned: 0
+      useAnimations: 0
+      animationName: 
+      delayToPlayAnimation: 0
+      useDelayToDisableAnimation: 0
+      delayToDisableAnimation: 0
+      animationUsedOnPlayer: 0
+      enableAnimatorLayer: 1
+      animatorLayerToEnableName: Dialogue
+    - Name: 
+      ID: 2
+      dialogOwnerName: Vice Captain
+      dialogContent: Once in the Bridge, Climb up the Platform to access the Travel
+        Console
+      showPreviousDialogLineOnOptions: 0
+      dialogLineInfoList: []
+      eventOnDialog:
+        m_PersistentCalls:
+          m_Calls: []
+      useEventToSendPlayer: 0
+      eventToSendPlayer:
+        m_PersistentCalls:
+          m_Calls: []
+      activateWhenDialogClosed: 0
+      activateRemoteTriggerSystem: 0
+      remoteTriggerName: 
+      useNexLineButton: 1
+      isEndOfDialog: 0
+      changeToDialogInfoID: 0
+      dialogInfoIDToActivate: 0
+      useRandomDialogInfoID: 0
+      useRandomDialogRange: 0
+      randomDialogRange: {x: 0, y: 0}
+      randomDialogIDList: 
+      checkConditionForNextLine: 0
+      dialogInfoIDToActivateOnConditionTrue: 0
+      dialogInfoIDToActivateOnConditionFalse: 0
+      eventToCheckConditionForNextLine:
+        m_PersistentCalls:
+          m_Calls: []
+      useEventToSendPlayerToCondition: 0
+      eventToSendPlayerToCondition:
+        m_PersistentCalls:
+          m_Calls: []
+      disableDialogAfterSelect: 0
+      dialogInfoIDToJump: 0
+      dialogInfoDisabled: 0
+      setNextCompleteDialogID: 0
+      setNewCompleteDialogID: 0
+      newCompleteDialogID: 0
+      delayToShowNextDialogLine: 5
+      delayToShowThisDialogLine: 0
+      useDialogLineSound: 0
+      dialogLineSound: {fileID: 0}
+      dialogLineAudioElement:
+        audioPlayMethod: 1
+        audioEventName: 
+        clip: {fileID: 0}
+        audioSourceName: 
+        audioSource: {fileID: 0}
+        audioSourceAssigned: 0
+      useAnimations: 0
+      animationName: 
+      delayToPlayAnimation: 0
+      useDelayToDisableAnimation: 0
+      delayToDisableAnimation: 0
+      animationUsedOnPlayer: 0
+      enableAnimatorLayer: 1
+      animatorLayerToEnableName: Dialogue
+    - Name: 
+      ID: 3
+      dialogOwnerName: Vice Captain
+      dialogContent: 'Hold On! Maintenance changed the Access code '
+      showPreviousDialogLineOnOptions: 0
+      dialogLineInfoList: []
+      eventOnDialog:
+        m_PersistentCalls:
+          m_Calls: []
+      useEventToSendPlayer: 0
+      eventToSendPlayer:
+        m_PersistentCalls:
+          m_Calls: []
+      activateWhenDialogClosed: 0
+      activateRemoteTriggerSystem: 0
+      remoteTriggerName: 
+      useNexLineButton: 1
+      isEndOfDialog: 0
+      changeToDialogInfoID: 0
+      dialogInfoIDToActivate: 0
+      useRandomDialogInfoID: 0
+      useRandomDialogRange: 0
+      randomDialogRange: {x: 0, y: 0}
+      randomDialogIDList: 
+      checkConditionForNextLine: 0
+      dialogInfoIDToActivateOnConditionTrue: 0
+      dialogInfoIDToActivateOnConditionFalse: 0
+      eventToCheckConditionForNextLine:
+        m_PersistentCalls:
+          m_Calls: []
+      useEventToSendPlayerToCondition: 0
+      eventToSendPlayerToCondition:
+        m_PersistentCalls:
+          m_Calls: []
+      disableDialogAfterSelect: 0
+      dialogInfoIDToJump: 0
+      dialogInfoDisabled: 0
+      setNextCompleteDialogID: 0
+      setNewCompleteDialogID: 0
+      newCompleteDialogID: 0
+      delayToShowNextDialogLine: 5
+      delayToShowThisDialogLine: 0
+      useDialogLineSound: 0
+      dialogLineSound: {fileID: 0}
+      dialogLineAudioElement:
+        audioPlayMethod: 1
+        audioEventName: 
+        clip: {fileID: 0}
+        audioSourceName: 
+        audioSource: {fileID: 0}
+        audioSourceAssigned: 0
+      useAnimations: 0
+      animationName: 
+      delayToPlayAnimation: 0
+      useDelayToDisableAnimation: 0
+      delayToDisableAnimation: 0
+      animationUsedOnPlayer: 0
+      enableAnimatorLayer: 1
+      animatorLayerToEnableName: Dialogue
+  currentDialogIndex: 0
+  dialogOwner: {fileID: 0}
+  showDialogOnwerName: 1
+  dialogActive: 0
+  dialogInProcess: 0
+  playingExternalDialog: 0
+  useEventsOnStartEndDialog: 0
+  eventOnStartDialog:
+    m_PersistentCalls:
+      m_Calls: []
+  eventOnEndDialog:
+    m_PersistentCalls:
+      m_Calls: []
+  pauseAIOnDialogStart: 0
+  resumeAIOnDialogEnd: 0
+  interruptWanderAroundStateIfActiveOnDialogStart: 0
+  disableWanderAroundStateOnDialogEnd: 0
+  useAnimations: 1
+  mainAnimator: {fileID: 0}
+  mainPlayerController: {fileID: 0}
+  playerAnimationsOnDialogEnabled: 1
+  dialogueActiveAnimatorName: Dialogue Active
+  newCharacterToAddDialog: {fileID: 0}
+  useDialogContentTemplate: 0
+  mainDialogContentTemplate: {fileID: 0}
+--- !u!114 &1957221395529162587
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8340307602815616027}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ceb6c90a67d825418766c477c318629, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  followObjectActive: 1
+  objectToFollow: {fileID: 0}
+  followPosition: 1
+  followRotation: 1
+  mainTransform: {fileID: 7768890547047281808}
+  checkIfObjectToFollowNull: 1
+  objectToFollowLocated: 1
+  showDebugPrint: 0
+--- !u!1 &8515756011239550750
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4486615986685552582}
+  - component: {fileID: 541730216150986611}
+  m_Layer: 2
+  m_Name: Change Player State System (Lower Walk Speed Example)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4486615986685552582
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8515756011239550750}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2217495754770753222}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &541730216150986611
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8515756011239550750}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 415646ac301bfa544b2959ae07c4bef4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  changePlayerStatesEnabled: 1
+  disableTriggerAfterEnter: 0
+  changePlayerMode: 0
+  playerModeName: 
+  setJumpEnabledState: 0
+  jumpEnabledState: 0
+  setDoubleJumpState: 0
+  doubleJumpState: 0
+  setCameraViewState: 0
+  setCameraToFirstPerson: 0
+  setNewDefaultThirdPersonCameraState: 0
+  newDefaultThirdPersonCameraStateName: 
+  setActionToChangeBetweenViewsState: 0
+  actionToChangeBetweenViewsState: 0
+  setCameraStateName: 0
+  cameraStateName: 
+  resetCameraRotationState: 0
+  setPlayerInputActionState: 0
+  playerInputActionState: 0
+  multiAxesInputName: 
+  axesInputName: 
+  setIgnoreCheckInputActiveState: 0
+  ignoreCheckInputActiveState: 0
+  multiAxesInputNameList: []
+  drawWeapon: 0
+  drawCurrentWeapon: 0
+  drawCertainWeapon: 0
+  weaponNameToDraw: 
+  isFireWeapon: 0
+  keepWeapon: 0
+  setCarryWeaponOnLowerPositionState: 1
+  carryWeaponOnLowerPositionState: 1
+  setCanFireWeaponsState: 1
+  canFireWeaponsState: 0
+  setGravityPowerState: 0
+  gravityPowerState: 0
+  setZeroGravityModeState: 0
+  zeroGravityModeState: 0
+  setGravityDirection: 0
+  setGravityManager: {fileID: 0}
+  setFreeFloatingModeState: 0
+  freeFloatingModeState: 0
+  setLookAtPointState: 0
+  lookAtPointState: 0
+  pointToLook: {fileID: 0}
+  useDurationToLookAtPoint: 0
+  durationToLookAtPoint: 0
+  enableLookAtPointStateAfterDuration: 0
+  setLookAtPointSpeed: 0
+  lookAtPointSpeed: 0
+  setMaxDistanceToFindTarget: 0
+  maxDistanceToFindTarget: 0
+  setUseLookTargetIconState: 0
+  useLookTargetIconState: 0
+  setOriginalUseLookTargetIconState: 0
+  setCameraZoomState: 0
+  cameraZoomState: 0
+  useCameraZoomDuration: 0
+  cameraZoomDuration: 0
+  enableCameraZoonInputAfterDuration: 0
+  setTransparentSurfaceDetectionState: 0
+  transparentSurfaceDetectionState: 0
+  setWalkSpeedValue: 0
+  walkSpeedValue: 0.5
+  setOriginalWalkSpeedValue: 0
+  setIncreaseWalkSpeedValue: 0
+  increaseWalkSpeedValue: 0.5
+  setIncreaseWalkSpeedEnabled: 0
+  increaseWalkSpeedEnabled: 0
+  setOriginalIncreaseWalkSpeedEnabledValue: 0
+  setPlayerStatusID: 0
+  playerStatusID: 0
+  setOriginalPlayerStatusID: 0
+  setCrouchState: 0
+  crouchStateToActivate: 0
+  setSprintEnabledState: 0
+  sprintEnabledState: 0
+  setOriginalSprintEnabledState: 0
+  setStairsAdherenceValue: 0
+  stairsMaxValue: 0.25
+  stairsMinValue: 0.2
+  stairsGroundAdherence: 8
+  changeRootMotionActive: 0
+  useRootMotionActive: 1
+  activateRagdollState: 0
+  ragdollPushDirection: {fileID: 0}
+  ragdollPushForceAmount: 0
+  setAbility: 0
+  abilityNameToSet: 
+  useAbilitiesListToEnable: 0
+  abilitiesListToEnable: []
+  useAbilitiesListToDisable: 0
+  abilitiesListToDisable: []
+  setCurrentPower: 0
+  currentPowerName: 
+  setCompassEnableValue: 0
+  compassEnabledValue: 0
+  showDebugPrint: 0
+  useRemoteEventOnObjectsFound: 0
+  removeEventNameList: []
+  useEventOnTrigger: 0
+  eventOnTrigger:
+    m_PersistentCalls:
+      m_Calls: []
+  sendPlayerOnEvent: 0
+  playerSendEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  setPlayerManually: 0
+  playerToConfigure: {fileID: 0}
+  currentPlayer: {fileID: 0}
+  searchPlayerOnSceneIfNotAssigned: 1
+--- !u!1 &9178432654888612158
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7047211006281240889}
+  m_Layer: 2
+  m_Name: Camera Position
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7047211006281240889
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9178432654888612158}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 1, z: 0, w: 0}
+  m_LocalPosition: {x: 0, y: 1.6, z: 0.898}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2897470500483444988}
+  m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd81a4d83b1da64e8d2a693dc21104b, type: 3}
+  m_Name: Leonadro Davinci
+  m_EditorClassIdentifier: 
+  apiURL: https://flowise-2-0.onrender.com/api/v1/prediction/350e7fe3-8f5d-4f87-beef-1500d8f4073a
+  aiName: 'Leonadro Davinci '
+  displayColor: {r: 1, g: 1, b: 1, a: 1}
+  responseDelay: 0.5
+  responseSound: {fileID: 8300000, guid: 64c272d6c6ca8e242babc193d3ee72e7, type: 3}

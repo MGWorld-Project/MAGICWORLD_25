@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd81a4d83b1da64e8d2a693dc21104b, type: 3}
+  m_Name: Dwayne Johnson
+  m_EditorClassIdentifier: 
+  apiURL: https://flowise-2-0.onrender.com/api/v1/prediction/a276f5c3-4bee-4dfe-b072-44645c5e6f24
+  aiName: Dwayne Johnson
+  displayColor: {r: 1, g: 1, b: 1, a: 1}
+  responseDelay: 0.5
+  responseSound: {fileID: 8300000, guid: 64c272d6c6ca8e242babc193d3ee72e7, type: 3}

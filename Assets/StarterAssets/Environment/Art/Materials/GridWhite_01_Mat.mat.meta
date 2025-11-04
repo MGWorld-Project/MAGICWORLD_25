@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: cc4e926e5f26f474faab72023c51a084
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 196526
+  packageName: Starter Assets - Third Person Character Controller | URP
+  packageVersion: 1.1.5
+  assetPath: Assets/StarterAssets/Environment/Art/Materials/GridWhite_01_Mat.mat
+  uploadId: 592926

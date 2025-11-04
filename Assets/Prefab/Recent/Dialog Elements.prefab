@@ -1,0 +1,2671 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5938630784953673565
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1625748496397689174}
+  m_Layer: 2
+  m_Name: String Action Position
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1625748496397689174
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5938630784953673565}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0.86, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7769263172228253786}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &6128054899748854405
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5761719257880926170}
+  m_Layer: 2
+  m_Name: Camera Position
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5761719257880926170
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6128054899748854405}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 1, z: 0, w: 0}
+  m_LocalPosition: {x: 0, y: 1.6, z: 0.898}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7769263172228253786}
+  m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
+--- !u!1 &6624227429506590634
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7769263172228253786}
+  - component: {fileID: 3402261741603368892}
+  - component: {fileID: 5306289120489671393}
+  - component: {fileID: 4896772155117852121}
+  - component: {fileID: 7452242926623537403}
+  - component: {fileID: 2333729308536371129}
+  - component: {fileID: 4544238045205041301}
+  - component: {fileID: 4867094967834264929}
+  - component: {fileID: 2987387069737811637}
+  m_Layer: 2
+  m_Name: Dialog System (With regular answers)
+  m_TagString: device
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!4 &7769263172228253786
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6624227429506590634}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -27.632439, y: 0, z: -3.9570923}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1625748496397689174}
+  - {fileID: 5761719257880926170}
+  m_Father: {fileID: 625865289250796402}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &3402261741603368892
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6624227429506590634}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.78, y: 2.06, z: 1.4735863}
+  m_Center: {x: 0, y: 1.02, z: 0.72679317}
+--- !u!114 &5306289120489671393
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6624227429506590634}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be8030885d591eb408518d093fad5d5b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  useOnlyForTrigger: 0
+  functionToSetPlayer: 
+  activateDeviceOnTriggerEnter: 0
+  useFreeInteraction: 0
+  useFreeInteractionEvent: 0
+  freeInteractionEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  useMoveCameraToDevice: 1
+  disableDeviceWhenStopUsing: 0
+  stopUsingDeviceWhenUnlock: 1
+  disableAndRemoveDeviceWhenUnlock: 0
+  functionToUseDevice:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 4867094967834264929}
+        m_TargetAssemblyTypeName: 
+        m_MethodName: activateDialog
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  usingDevice: 0
+  unlockFunctionCall:
+    m_PersistentCalls:
+      m_Calls: []
+  lockFunctionCall:
+    m_PersistentCalls:
+      m_Calls: []
+  currentPlayer: {fileID: 0}
+  activateEventOnTriggerStay: 0
+  triggerStayEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  eventOnTriggerStayRate: 0
+  activateEventOnTriggerEnter: 0
+  triggerEnterEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  activateEventOnTriggerExit: 0
+  triggerExitEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  sendPlayerOnTriggerEnter: 0
+  eventToSendPlayerOnTriggerEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  sendPlayerOnTriggerExit: 0
+  eventToSendPlayerOnTriggerExit:
+    m_PersistentCalls:
+      m_Calls: []
+  activateEventIfUnableToUseDevice: 0
+  unableToUseDeviceEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  sendCurrentPlayerOnEvent: 1
+  setCurrentPlayerEvent:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 4867094967834264929}
+        m_TargetAssemblyTypeName: dialogContentSystem, Assembly-CSharp
+        m_MethodName: setCurrentPlayer
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  useEventOnStartUsingDevice: 1
+  useEventOnStopUsingDevice: 1
+  eventOnStartUsingDevice:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: 
+        m_MethodName: setPatrolPauseState
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
+  eventOnStopUsingDevice:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: 
+        m_MethodName: setPatrolPauseState
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  deviceCanBeUsed: 1
+  playerInside: 0
+  cameraMovementManager: {fileID: 0}
+  deviceMovementManager: {fileID: 0}
+  disableDeviceInteractionAfterUsingOnce: 0
+  useConditionSystemToStartDevice: 0
+  mainGKCConditionInfoToStartDevice: {fileID: 0}
+  useConditionSystemToStopDevice: 0
+  mainGKCConditionInfoToStopDevice: {fileID: 0}
+  showDebugPrint: 0
+--- !u!82 &4896772155117852121
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6624227429506590634}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1.66
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 0
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 0
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 0
+--- !u!114 &7452242926623537403
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6624227429506590634}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f9a8b31f995e2034892d0ff2804df26f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  cameraMovementActive: 1
+  cameraPosition: {fileID: 6128054899748854405}
+  smoothCameraMovement: 1
+  useFixedLerpMovement: 1
+  fixedLerpMovementSpeed: 2
+  cameraMovementSpeedThirdPerson: 1
+  cameraMovementSpeedFirstPerson: 0.2
+  secondMoveCameraToDevice: 0
+  unlockCursor: 1
+  ignoreHideCursorOnClick: 0
+  setNewMouseCursorControllerSpeed: 0
+  newMouseCursroControllerSpeed: 0
+  disablePlayerMeshGameObject: 1
+  enablePlayerMeshGameObjectIfFirstPersonActive: 0
+  ignoreFBAActiveIfDisablePlayerMesh: 0
+  ignoreCameraPositionAdjusmentOnFBA: 0
+  disableWeaponsCamera: 0
+  keepWeaponsIfCarrying: 1
+  drawWeaponsIfPreviouslyCarrying: 1
+  keepOnlyIfPlayerIsOnFirstPerson: 0
+  disableWeaponsDirectlyOnStart: 0
+  ignoreMeleeWeaponCheck: 0
+  carryWeaponOnLowerPositionActive: 0
+  setPlayerCameraRotationOnExit: 0
+  playerPivotTransformThirdPerson: {fileID: 0}
+  playerCameraTransformThirdPerson: {fileID: 0}
+  playerPivotTransformFirstPerson: {fileID: 0}
+  playerCameraTransformFirstPerson: {fileID: 0}
+  alignPlayerWithCameraPositionOnStartUseDevice: 0
+  alignPlayerWithCameraPositionOnStopUseDevice: 0
+  alignPlayerWithCameraRotationOnStartUseDevice: 0
+  alignPlayerWithCameraRotationOnStopUseDevice: 0
+  customAlignPlayerTransform: {fileID: 0}
+  resetPlayerCameraDirection: 0
+  disableSecondaryPlayerHUD: 1
+  disableAllPlayerHUD: 1
+  disableTouchControls: 1
+  disableAllDynamicUIElements: 1
+  disableInteractionTouchButtonOnUsingDevice: 0
+  showGizmo: 0
+  gizmoRadius: 0.1
+  gizmoLabelColor: {r: 0, g: 0, b: 0, a: 1}
+  gizmoArrowLength: 0.3
+  gizmoArrowLineLength: 0.5
+  gizmoArrowAngle: 20
+  gizmoArrowColor: {r: 1, g: 1, b: 1, a: 1}
+  ignoreMoveCameraFunctionEnabled: 0
+--- !u!114 &2333729308536371129
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6624227429506590634}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 80fe7bfbecac2ee4895bd133d0b782df, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  deviceName: Friend
+  deviceAction: Talk
+  useMultipleInteraction: 0
+  multipleInteractionNameList: []
+  secondaryDeviceAction: 
+  reloadDeviceActionOnPress: 0
+  hideIconOnPress: 0
+  disableIconOnPress: 0
+  showIcon: 1
+  showTouchIconButton: 1
+  hideIconOnUseDevice: 0
+  showIconOnStopUseDevice: 0
+  useTransformForStringAction: 1
+  transformForStringAction: {fileID: 1625748496397689174}
+  useSeparatedTransformForEveryView: 0
+  transformForThirdPerson: {fileID: 0}
+  transformForFirstPerson: {fileID: 0}
+  useLocalOffset: 1
+  actionOffset: 0
+  setUsingDeviceState: 0
+  setTextFontSizeActive: 0
+  textFontSize: 17
+  iconEnabled: 1
+  useRaycastToDetectDeviceParts: 0
+  usingDevice: 0
+  useCustomMinDistanceToUseDevice: 0
+  customMinDistanceToUseDevice: 0
+  ignoreDistanceToDevice: 0
+  useCustomMinAngleToUse: 0
+  customMinAngleToUseDevice: 0
+  useRelativeDirectionBetweenPlayerAndObject: 0
+  useCustomIconButtonInfo: 0
+  customIconButtonInfoName: 
+  ignoreUseOnlyDeviceIfVisibleOnCamera: 0
+  useCustomDeviceTransformPosition: 0
+  customDeviceTransformPosition: {fileID: 0}
+  useFixedDeviceIconPosition: 0
+  checkIfObstacleBetweenDeviceAndPlayer: 0
+  showIconTexture: 0
+  iconTexture: {fileID: 0}
+  useObjectDescription: 0
+  objectDescription: 
+  descriptionFontSize: 14
+  showObjectAmount: 0
+  objectAmount: 0
+  useHoldInteractionButton: 0
+  holdInteractionButtonDuration: 0
+  showGizmo: 0
+  gizmoLabelColor: {r: 0, g: 1, b: 0, a: 1}
+  gizmoColor: {r: 1, g: 1, b: 1, a: 1}
+  gizmoRadius: 0.3
+--- !u!114 &4544238045205041301
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6624227429506590634}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 17ddab01b84015e4981a3f039ef51d7a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  useOutlineEnabled: 0
+  shaderOutlineWidthName: _Outline
+  shaderOutlineColorName: _OutlineColor
+  useCustomOutlineValues: 0
+  customOutlineWidth: 0.05
+  customOutlineColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  useCustomShader: 0
+  customShader: {fileID: 0}
+  customActiveDuration: 2
+  useTransparencyActive: 1
+  transparencyActive: 0
+  useCustomTransparencyValues: 0
+  customAlphaTransparency: 0
+  meshParent: {fileID: 0}
+  ignoreParticles: 0
+  ignoreLineRenderer: 0
+  useMeshesToIgnore: 0
+  meshesToIgnore: []
+  useCustomMeshList: 0
+  customMeshList: []
+  showDebugPrint: 0
+  renderElementsStored: 0
+  outlineActive: 0
+  outlineTemporaryActive: 0
+  rendererParts: []
+--- !u!114 &4867094967834264929
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6624227429506590634}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9fdf783067d618f479f4353a0453fd4a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  dialogContentID: 1
+  dialogContentScene: 0
+  completeDialogInfoList:
+  - Name: Make Friend AI to follow player
+    ID: 0
+    playDialogWithoutPausingPlayerActions: 0
+    playDialogsAutomatically: 1
+    pausePlayerActionsInput: 0
+    pausePlayerMovementInput: 0
+    canUseInputToSetNextDialog: 1
+    showFullDialogLineOnInputIfTextPartByPart: 1
+    showDialogLineWordByWord: 0
+    dialogLineWordSpeed: 0.5
+    showDialogLineLetterByLetter: 0
+    dialogLineLetterSpeed: 0.03
+    useCustomTextAnchorAndAligment: 0
+    textAnchor: 4
+    stopDialogIfPlayerDistanceTooFar: 0
+    maxDistanceToStopDialog: 0
+    rewindLastDialogIfStopped: 0
+    eventOnDialogStopped:
+      m_PersistentCalls:
+        m_Calls: []
+    playDialogOnTriggerEnter: 0
+    eventToPlayDialogOnTriggerEnter:
+      m_PersistentCalls:
+        m_Calls: []
+    dialogInfoList:
+    - Name: 
+      ID: 0
+      dialogOwnerName: Jay
+      dialogContent: Hi, didn't expet to see you here.
+      showPreviousDialogLineOnOptions: 0
+      dialogLineInfoList: []
+      eventOnDialog:
+        m_PersistentCalls:
+          m_Calls: []
+      useEventToSendPlayer: 0
+      eventToSendPlayer:
+        m_PersistentCalls:
+          m_Calls: []
+      activateWhenDialogClosed: 0
+      activateRemoteTriggerSystem: 0
+      remoteTriggerName: 
+      useNexLineButton: 1
+      isEndOfDialog: 0
+      changeToDialogInfoID: 1
+      dialogInfoIDToActivate: 1
+      useRandomDialogInfoID: 0
+      useRandomDialogRange: 0
+      randomDialogRange: {x: 0, y: 0}
+      randomDialogIDList: 
+      checkConditionForNextLine: 0
+      dialogInfoIDToActivateOnConditionTrue: 0
+      dialogInfoIDToActivateOnConditionFalse: 0
+      eventToCheckConditionForNextLine:
+        m_PersistentCalls:
+          m_Calls: []
+      useEventToSendPlayerToCondition: 0
+      eventToSendPlayerToCondition:
+        m_PersistentCalls:
+          m_Calls: []
+      disableDialogAfterSelect: 0
+      dialogInfoIDToJump: 0
+      dialogInfoDisabled: 0
+      setNextCompleteDialogID: 0
+      setNewCompleteDialogID: 0
+      newCompleteDialogID: 0
+      delayToShowNextDialogLine: 5
+      delayToShowThisDialogLine: 0
+      useDialogLineSound: 0
+      dialogLineSound: {fileID: 0}
+      dialogLineAudioElement:
+        audioPlayMethod: 1
+        audioEventName: 
+        clip: {fileID: 0}
+        audioSourceName: 
+        audioSource: {fileID: 0}
+        audioSourceAssigned: 0
+      useAnimations: 0
+      animationName: 
+      delayToPlayAnimation: 0
+      useDelayToDisableAnimation: 0
+      delayToDisableAnimation: 0
+      animationUsedOnPlayer: 0
+      enableAnimatorLayer: 1
+      animatorLayerToEnableName: Dialogue
+    - Name: 
+      ID: 1
+      dialogOwnerName: Jay
+      dialogContent: Can I join your team?
+      showPreviousDialogLineOnOptions: 0
+      dialogLineInfoList:
+      - Name: 
+        ID: 0
+        dialogLineContent: Yes.
+        dialogInfoIDToActivate: 2
+        useRandomDialogInfoID: 0
+        useRandomDialogRange: 0
+        randomDialogRange: {x: 0, y: 0}
+        randomDialogIDList: 
+        activateRemoteTriggerSystem: 0
+        remoteTriggerName: 
+        dialogLineButton: {fileID: 0}
+        disableLineAfterSelect: 0
+        lineDisabled: 0
+        useStatToShowLine: 0
+        statName: 
+        statIsAmount: 0
+        minStateValue: 0
+        boolStateValue: 0
+        answerNotAvailable: 0
+        extraDialogLineContent: 
+        checkConditionForNextLine: 0
+        dialogInfoIDToActivateOnConditionTrue: 0
+        dialogInfoIDToActivateOnConditionFalse: 0
+        eventToCheckConditionForNextLine:
+          m_PersistentCalls:
+            m_Calls: []
+        useEventToSendPlayerToCondition: 0
+        eventToSendPlayerToCondition:
+          m_PersistentCalls:
+            m_Calls: []
+      - Name: 
+        ID: 0
+        dialogLineContent: No.
+        dialogInfoIDToActivate: 3
+        useRandomDialogInfoID: 0
+        useRandomDialogRange: 0
+        randomDialogRange: {x: 0, y: 0}
+        randomDialogIDList: 
+        activateRemoteTriggerSystem: 0
+        remoteTriggerName: 
+        dialogLineButton: {fileID: 0}
+        disableLineAfterSelect: 0
+        lineDisabled: 0
+        useStatToShowLine: 0
+        statName: 
+        statIsAmount: 0
+        minStateValue: 0
+        boolStateValue: 0
+        answerNotAvailable: 0
+        extraDialogLineContent: 
+        checkConditionForNextLine: 0
+        dialogInfoIDToActivateOnConditionTrue: 0
+        dialogInfoIDToActivateOnConditionFalse: 0
+        eventToCheckConditionForNextLine:
+          m_PersistentCalls:
+            m_Calls: []
+        useEventToSendPlayerToCondition: 0
+        eventToSendPlayerToCondition:
+          m_PersistentCalls:
+            m_Calls: []
+      - Name: 
+        ID: 0
+        dialogLineContent: More people in my team?
+        dialogInfoIDToActivate: 4
+        useRandomDialogInfoID: 0
+        useRandomDialogRange: 0
+        randomDialogRange: {x: 0, y: 0}
+        randomDialogIDList: 
+        activateRemoteTriggerSystem: 0
+        remoteTriggerName: 
+        dialogLineButton: {fileID: 0}
+        disableLineAfterSelect: 0
+        lineDisabled: 0
+        useStatToShowLine: 0
+        statName: 
+        statIsAmount: 0
+        minStateValue: 0
+        boolStateValue: 0
+        answerNotAvailable: 0
+        extraDialogLineContent: 
+        checkConditionForNextLine: 0
+        dialogInfoIDToActivateOnConditionTrue: 0
+        dialogInfoIDToActivateOnConditionFalse: 0
+        eventToCheckConditionForNextLine:
+          m_PersistentCalls:
+            m_Calls: []
+        useEventToSendPlayerToCondition: 0
+        eventToSendPlayerToCondition:
+          m_PersistentCalls:
+            m_Calls: []
+      eventOnDialog:
+        m_PersistentCalls:
+          m_Calls: []
+      useEventToSendPlayer: 0
+      eventToSendPlayer:
+        m_PersistentCalls:
+          m_Calls: []
+      activateWhenDialogClosed: 0
+      activateRemoteTriggerSystem: 0
+      remoteTriggerName: 
+      useNexLineButton: 0
+      isEndOfDialog: 0
+      changeToDialogInfoID: 0
+      dialogInfoIDToActivate: 0
+      useRandomDialogInfoID: 0
+      useRandomDialogRange: 0
+      randomDialogRange: {x: 0, y: 0}
+      randomDialogIDList: 
+      checkConditionForNextLine: 0
+      dialogInfoIDToActivateOnConditionTrue: 0
+      dialogInfoIDToActivateOnConditionFalse: 0
+      eventToCheckConditionForNextLine:
+        m_PersistentCalls:
+          m_Calls: []
+      useEventToSendPlayerToCondition: 0
+      eventToSendPlayerToCondition:
+        m_PersistentCalls:
+          m_Calls: []
+      disableDialogAfterSelect: 0
+      dialogInfoIDToJump: 0
+      dialogInfoDisabled: 0
+      setNextCompleteDialogID: 0
+      setNewCompleteDialogID: 0
+      newCompleteDialogID: 0
+      delayToShowNextDialogLine: 5
+      delayToShowThisDialogLine: 0
+      useDialogLineSound: 0
+      dialogLineSound: {fileID: 0}
+      dialogLineAudioElement:
+        audioPlayMethod: 1
+        audioEventName: 
+        clip: {fileID: 0}
+        audioSourceName: 
+        audioSource: {fileID: 0}
+        audioSourceAssigned: 0
+      useAnimations: 0
+      animationName: 
+      delayToPlayAnimation: 0
+      useDelayToDisableAnimation: 0
+      delayToDisableAnimation: 0
+      animationUsedOnPlayer: 0
+      enableAnimatorLayer: 1
+      animatorLayerToEnableName: Dialogue
+    - Name: 
+      ID: 2
+      dialogOwnerName: Jay
+      dialogContent: Nice, let me open that door.
+      showPreviousDialogLineOnOptions: 0
+      dialogLineInfoList: []
+      eventOnDialog:
+        m_PersistentCalls:
+          m_Calls:
+          - m_Target: {fileID: 5306289120489671393}
+            m_TargetAssemblyTypeName: 
+            m_MethodName: removeDeviceFromListExternalCall
+            m_Mode: 1
+            m_Arguments:
+              m_ObjectArgument: {fileID: 0}
+              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+              m_IntArgument: 0
+              m_FloatArgument: 0
+              m_StringArgument: 
+              m_BoolArgument: 0
+            m_CallState: 2
+          - m_Target: {fileID: 3402261741603368892}
+            m_TargetAssemblyTypeName: 
+            m_MethodName: set_enabled
+            m_Mode: 6
+            m_Arguments:
+              m_ObjectArgument: {fileID: 0}
+              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+              m_IntArgument: 0
+              m_FloatArgument: 0
+              m_StringArgument: 
+              m_BoolArgument: 0
+            m_CallState: 2
+          - m_Target: {fileID: 0}
+            m_TargetAssemblyTypeName: 
+            m_MethodName: unlockDoor
+            m_Mode: 1
+            m_Arguments:
+              m_ObjectArgument: {fileID: 0}
+              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+              m_IntArgument: 0
+              m_FloatArgument: 0
+              m_StringArgument: 
+              m_BoolArgument: 0
+            m_CallState: 2
+      useEventToSendPlayer: 0
+      eventToSendPlayer:
+        m_PersistentCalls:
+          m_Calls: []
+      activateWhenDialogClosed: 1
+      activateRemoteTriggerSystem: 1
+      remoteTriggerName: Add AI as friend in the friend list manager
+      useNexLineButton: 0
+      isEndOfDialog: 1
+      changeToDialogInfoID: 0
+      dialogInfoIDToActivate: 0
+      useRandomDialogInfoID: 0
+      useRandomDialogRange: 0
+      randomDialogRange: {x: 0, y: 0}
+      randomDialogIDList: 
+      checkConditionForNextLine: 0
+      dialogInfoIDToActivateOnConditionTrue: 0
+      dialogInfoIDToActivateOnConditionFalse: 0
+      eventToCheckConditionForNextLine:
+        m_PersistentCalls:
+          m_Calls: []
+      useEventToSendPlayerToCondition: 0
+      eventToSendPlayerToCondition:
+        m_PersistentCalls:
+          m_Calls: []
+      disableDialogAfterSelect: 0
+      dialogInfoIDToJump: 0
+      dialogInfoDisabled: 0
+      setNextCompleteDialogID: 0
+      setNewCompleteDialogID: 0
+      newCompleteDialogID: 0
+      delayToShowNextDialogLine: 5
+      delayToShowThisDialogLine: 0
+      useDialogLineSound: 0
+      dialogLineSound: {fileID: 0}
+      dialogLineAudioElement:
+        audioPlayMethod: 1
+        audioEventName: 
+        clip: {fileID: 0}
+        audioSourceName: 
+        audioSource: {fileID: 0}
+        audioSourceAssigned: 0
+      useAnimations: 0
+      animationName: 
+      delayToPlayAnimation: 0
+      useDelayToDisableAnimation: 0
+      delayToDisableAnimation: 0
+      animationUsedOnPlayer: 0
+      enableAnimatorLayer: 1
+      animatorLayerToEnableName: Dialogue
+    - Name: 
+      ID: 3
+      dialogOwnerName: Jay
+      dialogContent: Oh men, why everyone always tell me the same?
+      showPreviousDialogLineOnOptions: 0
+      dialogLineInfoList: []
+      eventOnDialog:
+        m_PersistentCalls:
+          m_Calls: []
+      useEventToSendPlayer: 0
+      eventToSendPlayer:
+        m_PersistentCalls:
+          m_Calls: []
+      activateWhenDialogClosed: 0
+      activateRemoteTriggerSystem: 0
+      remoteTriggerName: 
+      useNexLineButton: 0
+      isEndOfDialog: 1
+      changeToDialogInfoID: 0
+      dialogInfoIDToActivate: 0
+      useRandomDialogInfoID: 0
+      useRandomDialogRange: 0
+      randomDialogRange: {x: 0, y: 0}
+      randomDialogIDList: 
+      checkConditionForNextLine: 0
+      dialogInfoIDToActivateOnConditionTrue: 0
+      dialogInfoIDToActivateOnConditionFalse: 0
+      eventToCheckConditionForNextLine:
+        m_PersistentCalls:
+          m_Calls: []
+      useEventToSendPlayerToCondition: 0
+      eventToSendPlayerToCondition:
+        m_PersistentCalls:
+          m_Calls: []
+      disableDialogAfterSelect: 0
+      dialogInfoIDToJump: 0
+      dialogInfoDisabled: 0
+      setNextCompleteDialogID: 0
+      setNewCompleteDialogID: 0
+      newCompleteDialogID: 0
+      delayToShowNextDialogLine: 5
+      delayToShowThisDialogLine: 0
+      useDialogLineSound: 0
+      dialogLineSound: {fileID: 0}
+      dialogLineAudioElement:
+        audioPlayMethod: 1
+        audioEventName: 
+        clip: {fileID: 0}
+        audioSourceName: 
+        audioSource: {fileID: 0}
+        audioSourceAssigned: 0
+      useAnimations: 0
+      animationName: 
+      delayToPlayAnimation: 0
+      useDelayToDisableAnimation: 0
+      delayToDisableAnimation: 0
+      animationUsedOnPlayer: 0
+      enableAnimatorLayer: 1
+      animatorLayerToEnableName: Dialogue
+    - Name: 
+      ID: 4
+      dialogOwnerName: Jay
+      dialogContent: Without me, that door don't wont open. What do you say then?
+      showPreviousDialogLineOnOptions: 0
+      dialogLineInfoList: []
+      eventOnDialog:
+        m_PersistentCalls:
+          m_Calls: []
+      useEventToSendPlayer: 0
+      eventToSendPlayer:
+        m_PersistentCalls:
+          m_Calls: []
+      activateWhenDialogClosed: 0
+      activateRemoteTriggerSystem: 0
+      remoteTriggerName: 
+      useNexLineButton: 1
+      isEndOfDialog: 0
+      changeToDialogInfoID: 1
+      dialogInfoIDToActivate: 1
+      useRandomDialogInfoID: 0
+      useRandomDialogRange: 0
+      randomDialogRange: {x: 0, y: 0}
+      randomDialogIDList: 
+      checkConditionForNextLine: 0
+      dialogInfoIDToActivateOnConditionTrue: 0
+      dialogInfoIDToActivateOnConditionFalse: 0
+      eventToCheckConditionForNextLine:
+        m_PersistentCalls:
+          m_Calls: []
+      useEventToSendPlayerToCondition: 0
+      eventToSendPlayerToCondition:
+        m_PersistentCalls:
+          m_Calls: []
+      disableDialogAfterSelect: 0
+      dialogInfoIDToJump: 0
+      dialogInfoDisabled: 0
+      setNextCompleteDialogID: 0
+      setNewCompleteDialogID: 0
+      newCompleteDialogID: 0
+      delayToShowNextDialogLine: 5
+      delayToShowThisDialogLine: 0
+      useDialogLineSound: 0
+      dialogLineSound: {fileID: 0}
+      dialogLineAudioElement:
+        audioPlayMethod: 1
+        audioEventName: 
+        clip: {fileID: 0}
+        audioSourceName: 
+        audioSource: {fileID: 0}
+        audioSourceAssigned: 0
+      useAnimations: 0
+      animationName: 
+      delayToPlayAnimation: 0
+      useDelayToDisableAnimation: 0
+      delayToDisableAnimation: 0
+      animationUsedOnPlayer: 0
+      enableAnimatorLayer: 1
+      animatorLayerToEnableName: Dialogue
+  currentDialogIndex: 0
+  dialogOwner: {fileID: 0}
+  showDialogOnwerName: 1
+  dialogActive: 0
+  dialogInProcess: 0
+  playingExternalDialog: 0
+  useEventsOnStartEndDialog: 0
+  eventOnStartDialog:
+    m_PersistentCalls:
+      m_Calls: []
+  eventOnEndDialog:
+    m_PersistentCalls:
+      m_Calls: []
+  pauseAIOnDialogStart: 0
+  resumeAIOnDialogEnd: 0
+  interruptWanderAroundStateIfActiveOnDialogStart: 0
+  disableWanderAroundStateOnDialogEnd: 0
+  useAnimations: 0
+  mainAnimator: {fileID: 0}
+  mainPlayerController: {fileID: 0}
+  playerAnimationsOnDialogEnabled: 1
+  dialogueActiveAnimatorName: Dialogue Active
+  newCharacterToAddDialog: {fileID: 0}
+  useDialogContentTemplate: 0
+  mainDialogContentTemplate: {fileID: 0}
+--- !u!114 &2987387069737811637
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6624227429506590634}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ceb6c90a67d825418766c477c318629, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  followObjectActive: 1
+  objectToFollow: {fileID: 0}
+  followPosition: 1
+  followRotation: 1
+  mainTransform: {fileID: 7769263172228253786}
+  checkIfObjectToFollowNull: 0
+  objectToFollowLocated: 0
+  showDebugPrint: 0
+--- !u!1 &8070753724204879306
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 625865289250796402}
+  m_Layer: 0
+  m_Name: Dialog Elements
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &625865289250796402
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8070753724204879306}
+  serializedVersion: 2
+  m_LocalRotation: {x: -1.0804513e-10, y: 1.1368684e-13, z: 4.2462964e-14, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0.00012207031}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 7769263172228253786}
+  - {fileID: 7191951715812936530}
+  - {fileID: 9214673326304353778}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &7188123130018781296
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 625865289250796402}
+    m_Modifications:
+    - target: {fileID: 1821872288940230, guid: 5f8a30df1eb487e41ad28ef39942a07b, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4404764247020322, guid: 5f8a30df1eb487e41ad28ef39942a07b, type: 3}
+      propertyPath: m_RootOrder
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4404764247020322, guid: 5f8a30df1eb487e41ad28ef39942a07b, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -8
+      objectReference: {fileID: 0}
+    - target: {fileID: 4404764247020322, guid: 5f8a30df1eb487e41ad28ef39942a07b, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4404764247020322, guid: 5f8a30df1eb487e41ad28ef39942a07b, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 4404764247020322, guid: 5f8a30df1eb487e41ad28ef39942a07b, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 4404764247020322, guid: 5f8a30df1eb487e41ad28ef39942a07b, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4404764247020322, guid: 5f8a30df1eb487e41ad28ef39942a07b, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 4404764247020322, guid: 5f8a30df1eb487e41ad28ef39942a07b, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114574387993000142, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: meshParent
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].ID
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[2].ID
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].ID
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].ID
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[5].ID
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[6].ID
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[7].ID
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[8].ID
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[9].ID
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[10].ID
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[11].ID
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[0].dialogContent
+      value: Hi , happy to see you here. im curently busy at the moment so comeback
+        later and we can learn together?
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].animationName
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].dialogContent
+      value: What would you like to know?
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].isEndOfDialog
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].useAnimations
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[2].animationName
+      value: Dialog 2 Example 2 Line 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[2].dialogContent
+      value: I don't believe on watches, don't ask me that again.
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[2].isEndOfDialog
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[2].useAnimations
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].animationName
+      value: Dialog 2 Example 2 Line 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].dialogContent
+      value: I don't believe on watches, don't ask me that again.
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].isEndOfDialog
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].useAnimations
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].animationName
+      value: Dialog 2 Example 2 Line 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].dialogContent
+      value: I don't believe on watches, don't ask me that again.
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].isEndOfDialog
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].useAnimations
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[5].animationName
+      value: Dialog 2 Example 2 Line 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[5].dialogContent
+      value: I don't believe on watches, don't ask me that again.
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[5].isEndOfDialog
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[5].useAnimations
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[6].animationName
+      value: Dialog 2 Example 2 Line 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[6].dialogContent
+      value: I don't believe on watches, don't ask me that again.
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[6].isEndOfDialog
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[7].animationName
+      value: Dialog 2 Example 2 Line 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[7].dialogContent
+      value: I don't believe on watches, don't ask me that again.
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[7].isEndOfDialog
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[8].animationName
+      value: Dialog 2 Example 2 Line 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[8].dialogContent
+      value: I don't believe on watches, don't ask me that again.
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[8].isEndOfDialog
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[9].animationName
+      value: Dialog 2 Example 2 Line 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[9].dialogContent
+      value: I don't believe on watches, don't ask me that again.
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[9].isEndOfDialog
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[10].animationName
+      value: Dialog 2 Example 2 Line 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[10].dialogContent
+      value: I don't believe on watches, don't ask me that again.
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[11].animationName
+      value: Dialog 2 Example 2 Line 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[11].dialogContent
+      value: I don't believe on watches, don't ask me that again.
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[0].dialogOwnerName
+      value: Einstein
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].dialogOwnerName
+      value: Einstein
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[2].dialogOwnerName
+      value: Jonny
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].dialogOwnerName
+      value: Jonny
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].dialogOwnerName
+      value: Jonny
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[5].dialogOwnerName
+      value: Jonny
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].useNexLineButton
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[2].useNexLineButton
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].useNexLineButton
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].useNexLineButton
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[5].useNexLineButton
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[6].useNexLineButton
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[7].useNexLineButton
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[8].useNexLineButton
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[9].useNexLineButton
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].remoteTriggerName
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[2].remoteTriggerName
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].remoteTriggerName
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].remoteTriggerName
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[5].remoteTriggerName
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[6].remoteTriggerName
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[7].remoteTriggerName
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].dialogInfoIDToJump
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[2].dialogInfoIDToJump
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].dialogInfoIDToJump
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].dialogInfoIDToJump
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[5].dialogInfoIDToJump
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[0].changeToDialogInfoID
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].changeToDialogInfoID
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[2].changeToDialogInfoID
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].changeToDialogInfoID
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].changeToDialogInfoID
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[5].changeToDialogInfoID
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[6].changeToDialogInfoID
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[7].changeToDialogInfoID
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[8].changeToDialogInfoID
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[9].changeToDialogInfoID
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].dialogInfoIDToActivate
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[2].dialogInfoIDToActivate
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].dialogInfoIDToActivate
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].dialogInfoIDToActivate
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[5].dialogInfoIDToActivate
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[6].dialogInfoIDToActivate
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[7].dialogInfoIDToActivate
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[8].dialogInfoIDToActivate
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[9].dialogInfoIDToActivate
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].activateWhenDialogClosed
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[2].activateWhenDialogClosed
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].activateWhenDialogClosed
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].activateWhenDialogClosed
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[5].activateWhenDialogClosed
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[6].activateWhenDialogClosed
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[7].activateWhenDialogClosed
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].activateRemoteTriggerSystem
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[2].activateRemoteTriggerSystem
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].activateRemoteTriggerSystem
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].activateRemoteTriggerSystem
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[5].activateRemoteTriggerSystem
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[6].activateRemoteTriggerSystem
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[7].activateRemoteTriggerSystem
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].dialogLineInfoList.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[2].dialogLineInfoList.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].dialogLineInfoList.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].dialogLineInfoList.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[5].dialogLineInfoList.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[6].dialogLineInfoList.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].dialogLineInfoList.Array.data[1].ID
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].dialogLineInfoList.Array.data[2].ID
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].dialogLineInfoList.Array.data[3].ID
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[2].dialogLineInfoList.Array.data[1].ID
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[2].dialogLineInfoList.Array.data[2].ID
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[2].dialogLineInfoList.Array.data[3].ID
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].dialogLineInfoList.Array.data[1].ID
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].dialogLineInfoList.Array.data[2].ID
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].dialogLineInfoList.Array.data[3].ID
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].dialogLineInfoList.Array.data[1].ID
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].dialogLineInfoList.Array.data[2].ID
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].dialogLineInfoList.Array.data[3].ID
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[5].dialogLineInfoList.Array.data[1].ID
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].dialogLineInfoList.Array.data[0].Name
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].dialogLineInfoList.Array.data[1].Name
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].dialogLineInfoList.Array.data[2].Name
+      value: Player
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].dialogLineInfoList.Array.data[3].Name
+      value: Player
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[2].dialogLineInfoList.Array.data[0].Name
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[2].dialogLineInfoList.Array.data[1].Name
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[2].dialogLineInfoList.Array.data[2].Name
+      value: Player
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[2].dialogLineInfoList.Array.data[3].Name
+      value: Player
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].dialogLineInfoList.Array.data[0].Name
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].dialogLineInfoList.Array.data[1].Name
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].dialogLineInfoList.Array.data[2].Name
+      value: Player
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].dialogLineInfoList.Array.data[3].Name
+      value: Player
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].dialogLineInfoList.Array.data[0].Name
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].dialogLineInfoList.Array.data[1].Name
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].dialogLineInfoList.Array.data[2].Name
+      value: Player
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].dialogLineInfoList.Array.data[3].Name
+      value: Player
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[5].dialogLineInfoList.Array.data[0].Name
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[5].dialogLineInfoList.Array.data[1].Name
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].dialogLineInfoList.Array.data[0].dialogLineContent
+      value: Tell me what you want.
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].dialogLineInfoList.Array.data[1].dialogLineContent
+      value: Good to know, bye.
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].dialogLineInfoList.Array.data[2].dialogLineContent
+      value: Nice wheater, don't you think?
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].dialogLineInfoList.Array.data[3].dialogLineContent
+      value: Do you know what time is it?
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].eventOnDialog.m_PersistentCalls.m_Calls.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[2].dialogLineInfoList.Array.data[0].dialogLineContent
+      value: Tell me what you want.
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[2].dialogLineInfoList.Array.data[1].dialogLineContent
+      value: Good to know, bye.
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[2].dialogLineInfoList.Array.data[2].dialogLineContent
+      value: Nice wheater, don't you think?
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[2].dialogLineInfoList.Array.data[3].dialogLineContent
+      value: Do you know what time is it?
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[2].eventOnDialog.m_PersistentCalls.m_Calls.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].dialogLineInfoList.Array.data[0].dialogLineContent
+      value: Tell me what you want.
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].dialogLineInfoList.Array.data[1].dialogLineContent
+      value: Good to know, bye.
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].dialogLineInfoList.Array.data[2].dialogLineContent
+      value: Nice wheater, don't you think?
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].dialogLineInfoList.Array.data[3].dialogLineContent
+      value: Do you know what time is it?
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].eventOnDialog.m_PersistentCalls.m_Calls.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].dialogLineInfoList.Array.data[0].dialogLineContent
+      value: Tell me what you want.
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].dialogLineInfoList.Array.data[1].dialogLineContent
+      value: Good to know, bye.
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].dialogLineInfoList.Array.data[2].dialogLineContent
+      value: Nice wheater, don't you think?
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].dialogLineInfoList.Array.data[3].dialogLineContent
+      value: Do you know what time is it?
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].eventOnDialog.m_PersistentCalls.m_Calls.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[5].dialogLineInfoList.Array.data[0].dialogLineContent
+      value: Tell me what you want.
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[5].dialogLineInfoList.Array.data[1].dialogLineContent
+      value: Good to know, bye.
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[5].eventOnDialog.m_PersistentCalls.m_Calls.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[6].eventOnDialog.m_PersistentCalls.m_Calls.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[7].eventOnDialog.m_PersistentCalls.m_Calls.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].dialogLineInfoList.Array.data[2].randomDialogRange.x
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].dialogLineInfoList.Array.data[2].randomDialogRange.y
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].dialogLineInfoList.Array.data[3].randomDialogRange.x
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].dialogLineInfoList.Array.data[3].randomDialogRange.y
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[2].dialogLineInfoList.Array.data[2].randomDialogRange.x
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[2].dialogLineInfoList.Array.data[2].randomDialogRange.y
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[2].dialogLineInfoList.Array.data[3].randomDialogRange.x
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[2].dialogLineInfoList.Array.data[3].randomDialogRange.y
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].dialogLineInfoList.Array.data[2].randomDialogRange.x
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].dialogLineInfoList.Array.data[2].randomDialogRange.y
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].dialogLineInfoList.Array.data[3].randomDialogRange.x
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].dialogLineInfoList.Array.data[3].randomDialogRange.y
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].dialogLineInfoList.Array.data[2].randomDialogRange.x
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].dialogLineInfoList.Array.data[2].randomDialogRange.y
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].dialogLineInfoList.Array.data[3].randomDialogRange.x
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].dialogLineInfoList.Array.data[3].randomDialogRange.y
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].dialogLineInfoList.Array.data[2].useRandomDialogInfoID
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[2].dialogLineInfoList.Array.data[2].useRandomDialogInfoID
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].dialogLineInfoList.Array.data[2].useRandomDialogInfoID
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].dialogLineInfoList.Array.data[2].useRandomDialogInfoID
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].dialogLineInfoList.Array.data[0].dialogInfoIDToActivate
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].dialogLineInfoList.Array.data[1].dialogInfoIDToActivate
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].dialogLineInfoList.Array.data[2].dialogInfoIDToActivate
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].dialogLineInfoList.Array.data[3].dialogInfoIDToActivate
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].dialogLineInfoList.Array.data[3].disableLineAfterSelect
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[2].dialogLineInfoList.Array.data[0].dialogInfoIDToActivate
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[2].dialogLineInfoList.Array.data[1].dialogInfoIDToActivate
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[2].dialogLineInfoList.Array.data[3].dialogInfoIDToActivate
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[2].dialogLineInfoList.Array.data[3].disableLineAfterSelect
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].dialogLineInfoList.Array.data[0].dialogInfoIDToActivate
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].dialogLineInfoList.Array.data[1].dialogInfoIDToActivate
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].dialogLineInfoList.Array.data[3].dialogInfoIDToActivate
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].dialogLineInfoList.Array.data[3].disableLineAfterSelect
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].dialogLineInfoList.Array.data[0].dialogInfoIDToActivate
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].dialogLineInfoList.Array.data[1].dialogInfoIDToActivate
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].dialogLineInfoList.Array.data[3].dialogInfoIDToActivate
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].dialogLineInfoList.Array.data[3].disableLineAfterSelect
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[5].dialogLineInfoList.Array.data[0].dialogInfoIDToActivate
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[5].dialogLineInfoList.Array.data[1].dialogInfoIDToActivate
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[5].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[5].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[6].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[6].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].dialogLineInfoList.Array.data[2].randomDialogIDList.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].dialogLineInfoList.Array.data[3].randomDialogIDList.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 7085353664192060900}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 7145370246439946894}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[2].dialogLineInfoList.Array.data[2].randomDialogIDList.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[2].dialogLineInfoList.Array.data[3].randomDialogIDList.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].dialogLineInfoList.Array.data[2].randomDialogIDList.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].dialogLineInfoList.Array.data[3].randomDialogIDList.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 7085353664192060900}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 7145370246439946894}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].dialogLineInfoList.Array.data[2].randomDialogIDList.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].dialogLineInfoList.Array.data[3].randomDialogIDList.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 7085353664192060900}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 7145370246439946894}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[5].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 7085353664192060900}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[5].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 7145370246439946894}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[6].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 7085353664192060900}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[6].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 7145370246439946894}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: 'completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].dialogLineInfoList.Array.data[2].randomDialogIDList.Array.data[0]'
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: 'completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].dialogLineInfoList.Array.data[2].randomDialogIDList.Array.data[1]'
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: 'completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].dialogLineInfoList.Array.data[2].randomDialogIDList.Array.data[2]'
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: 'completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].dialogLineInfoList.Array.data[3].randomDialogIDList.Array.data[0]'
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: 'completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].dialogLineInfoList.Array.data[3].randomDialogIDList.Array.data[1]'
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: 'completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].dialogLineInfoList.Array.data[3].randomDialogIDList.Array.data[2]'
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: 'completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[2].dialogLineInfoList.Array.data[2].randomDialogIDList.Array.data[0]'
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: 'completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[2].dialogLineInfoList.Array.data[2].randomDialogIDList.Array.data[1]'
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: 'completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[2].dialogLineInfoList.Array.data[2].randomDialogIDList.Array.data[2]'
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: 'completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[2].dialogLineInfoList.Array.data[3].randomDialogIDList.Array.data[0]'
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: 'completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[2].dialogLineInfoList.Array.data[3].randomDialogIDList.Array.data[1]'
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: 'completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[2].dialogLineInfoList.Array.data[3].randomDialogIDList.Array.data[2]'
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: 'completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].dialogLineInfoList.Array.data[2].randomDialogIDList.Array.data[0]'
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: 'completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].dialogLineInfoList.Array.data[2].randomDialogIDList.Array.data[1]'
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: 'completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].dialogLineInfoList.Array.data[2].randomDialogIDList.Array.data[2]'
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: 'completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].dialogLineInfoList.Array.data[3].randomDialogIDList.Array.data[0]'
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: 'completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].dialogLineInfoList.Array.data[3].randomDialogIDList.Array.data[1]'
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: 'completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].dialogLineInfoList.Array.data[3].randomDialogIDList.Array.data[2]'
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: 'completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].dialogLineInfoList.Array.data[2].randomDialogIDList.Array.data[0]'
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: 'completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].dialogLineInfoList.Array.data[2].randomDialogIDList.Array.data[1]'
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: 'completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].dialogLineInfoList.Array.data[2].randomDialogIDList.Array.data[2]'
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: 'completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].dialogLineInfoList.Array.data[3].randomDialogIDList.Array.data[0]'
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: 'completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].dialogLineInfoList.Array.data[3].randomDialogIDList.Array.data[1]'
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: 'completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].dialogLineInfoList.Array.data[3].randomDialogIDList.Array.data[2]'
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[5].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[5].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[6].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[6].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: removeDeviceFromListExternalCall
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: set_enabled
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: removeDeviceFromListExternalCall
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: set_enabled
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: removeDeviceFromListExternalCall
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: set_enabled
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[5].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: removeDeviceFromListExternalCall
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[5].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: set_enabled
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[6].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: removeDeviceFromListExternalCall
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[6].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: set_enabled
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[1].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[3].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[4].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[5].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[5].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[6].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 114966222468782272, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+        type: 3}
+      propertyPath: completeDialogInfoList.Array.data[0].dialogInfoList.Array.data[6].eventOnDialog.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 5f8a30df1eb487e41ad28ef39942a07b, type: 3}
+--- !u!114 &7085353664192060900 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 114116633062524308, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+    type: 3}
+  m_PrefabInstance: {fileID: 7188123130018781296}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be8030885d591eb408518d093fad5d5b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!65 &7145370246439946894 stripped
+BoxCollider:
+  m_CorrespondingSourceObject: {fileID: 65341255600247550, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+    type: 3}
+  m_PrefabInstance: {fileID: 7188123130018781296}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &7191951715812936530 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4404764247020322, guid: 5f8a30df1eb487e41ad28ef39942a07b,
+    type: 3}
+  m_PrefabInstance: {fileID: 7188123130018781296}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &9219301446793733530
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 625865289250796402}
+    m_Modifications:
+    - target: {fileID: 1493731555381174, guid: c3caaa984ff73ba49a6d1b49e8dc4707, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4663305750837352, guid: c3caaa984ff73ba49a6d1b49e8dc4707, type: 3}
+      propertyPath: m_RootOrder
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4663305750837352, guid: c3caaa984ff73ba49a6d1b49e8dc4707, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -12.78
+      objectReference: {fileID: 0}
+    - target: {fileID: 4663305750837352, guid: c3caaa984ff73ba49a6d1b49e8dc4707, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4663305750837352, guid: c3caaa984ff73ba49a6d1b49e8dc4707, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 22.06
+      objectReference: {fileID: 0}
+    - target: {fileID: 4663305750837352, guid: c3caaa984ff73ba49a6d1b49e8dc4707, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4663305750837352, guid: c3caaa984ff73ba49a6d1b49e8dc4707, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4663305750837352, guid: c3caaa984ff73ba49a6d1b49e8dc4707, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4663305750837352, guid: c3caaa984ff73ba49a6d1b49e8dc4707, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114278990467359920, guid: c3caaa984ff73ba49a6d1b49e8dc4707,
+        type: 3}
+      propertyPath: meshParent
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 114573293545888302, guid: c3caaa984ff73ba49a6d1b49e8dc4707,
+        type: 3}
+      propertyPath: objectToFollow
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 114744330585262716, guid: c3caaa984ff73ba49a6d1b49e8dc4707,
+        type: 3}
+      propertyPath: dialogOwner
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 114744330585262716, guid: c3caaa984ff73ba49a6d1b49e8dc4707,
+        type: 3}
+      propertyPath: mainAnimator
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 114744330585262716, guid: c3caaa984ff73ba49a6d1b49e8dc4707,
+        type: 3}
+      propertyPath: mainPlayerController
+      value: 
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: c3caaa984ff73ba49a6d1b49e8dc4707, type: 3}
+--- !u!4 &9214673326304353778 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4663305750837352, guid: c3caaa984ff73ba49a6d1b49e8dc4707,
+    type: 3}
+  m_PrefabInstance: {fileID: 9219301446793733530}
+  m_PrefabAsset: {fileID: 0}

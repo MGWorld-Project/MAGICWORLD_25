@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 1ef8d2ff76f3c7a4eab4f89000fc65f9
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 196526
+  packageName: Starter Assets - Third Person Character Controller | URP
+  packageVersion: 1.1.5
+  assetPath: Assets/StarterAssets/ThirdPersonController/Character/Materials/M_Armature_Body.mat
+  uploadId: 592926
