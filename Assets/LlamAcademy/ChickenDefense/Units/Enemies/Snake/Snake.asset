@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 57f2f717068346fbaf05a21b62f88c69, type: 3}
+  m_Name: Snake
+  m_EditorClassIdentifier: 
+  Health: 7
+  UIIcon: {fileID: 2800000, guid: 6ca0cc8ef41e5c34d9235ddbd608ab1c, type: 3}
+  Prefab: {fileID: 8821808129739119308, guid: 900a3894a97585e4dbe416552aaee14c, type: 3}
+  PlacementGhostPrefab: {fileID: 0}
+  ResourceCost: {fileID: 0}
+  NavMeshAgentConfig: {fileID: 11400000, guid: 7dc4a77d613044e4c834cad183e56465, type: 2}
+  AttackConfig: {fileID: 0}
+  RunAwayConfig: {fileID: 11400000, guid: 535104c9f8384a04597397d452fa7e8e, type: 2}
